@@ -2,6 +2,10 @@
 
 A series by Frank J. Briguglio on what identities can bring about together, beyond who has access. It comprises an introduction, a foundation, three parts, and an applied companion.
 
+## Reading edition
+
+The interactive reading edition is published at **https://frankiebrig-cis.github.io/composed-identity-security/**. It carries the full text of every document, together with explorable workflows, diagrams, and reference material. The source of that page is [`index.html`](index.html).
+
 ## License
 
 © 2026 Frank J. Briguglio. The content of this repository is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). The full license text is in [LICENSE](LICENSE). The papers are written in a personal capacity.
