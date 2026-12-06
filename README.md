@@ -4,9 +4,9 @@ A series by Frank J. Briguglio on what identities can bring about together, beyo
 
 ## Reading edition
 
-The interactive reading edition is published at **https://frankiebrig-cis.github.io/composed-identity-security/**. It carries the full text of every document, together with explorable workflows, diagrams, and reference material. The source of that page is [`index.html`](index.html).
+The interactive reading edition is published at **https://frankiebrig-cis.github.io/composed-identity-security/**. It carries the full text of every document, together with sixteen explorers that let a reader work the series' tables, figures, and worked cases: among them the seam test, the assessment record, framework alignment for the applied companion, and the advisory case carried through every step of the method. An index groups the explorers by what a reader is trying to do, and each section links to the explorers drawn from it. The site also has pages for writing and talks. The source of that page is [`index.html`](index.html).
 
-An interactive edition, in beta, keeps the full text as its spine and places each interactive explorer inside the section that discusses it, with a map of the concepts the series defines on its home page. It is at **https://frankiebrig-cis.github.io/composed-identity-security/beta/**.
+The earlier beta address, `/beta/`, now redirects to the reading edition.
 
 ## License
 

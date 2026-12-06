@@ -271,6 +271,104 @@ footer.attrib p{margin:0 0 6px}footer.attrib .cite{color:var(--body)}footer.attr
   .cards{grid-template-columns:1fr}.seamgrid,.claims{grid-template-columns:1fr}
 }
 @media print{#side,#menu,.pager,.pathbar{display:none}#app{display:block}.wrap{max-width:none;padding:0}}
+/* ---------- beta additions ---------- */
+.betatag{font:700 10px var(--head);letter-spacing:.12em;color:#7C2D12;background:var(--amberwash);border-radius:4px;padding:2px 6px;vertical-align:middle;margin-left:6px}
+.navcount{float:right;font:700 11px/18px var(--head);color:#94A3B8;background:#1A2540;border-radius:9px;padding:0 7px;margin-top:1px}
+.newtag{font:700 10px var(--head);letter-spacing:.1em;color:#fff;background:var(--amber);border-radius:4px;padding:2px 6px;vertical-align:2px}
+.xhead{display:flex;justify-content:space-between;align-items:baseline;margin-top:44px}
+.xhead h2{font-family:var(--head);color:var(--ink);font-size:24px;margin:0}
+.xhead a{font-weight:600;text-decoration:none}
+.explore{margin-top:16px}
+.xcard .xg{display:block;font:700 10.5px var(--head);letter-spacing:.12em;color:var(--amberdeep);margin-bottom:6px;text-transform:uppercase}
+.xgroup{margin:30px 0 0}
+.xgroup h2{font-family:var(--head);color:var(--ink);font-size:21px;margin:0 0 2px}
+.xgroup > .seen{margin:0 0 14px}
+.xgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.xcard2{border:1.5px solid var(--line2);border-radius:10px;padding:16px 18px;background:#fff}
+.xcard2:hover{border-color:var(--amber)}
+.xcard2 .xt{font-family:var(--head);font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;display:block;margin-bottom:6px}
+.xcard2 .xt:hover{color:var(--amberdeep)}
+.xcard2 p{margin:0 0 10px;font-size:15px;line-height:1.5;color:var(--body)}
+.xsrc{font-size:12.5px;color:var(--muted)}.xsrc a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}.xsrc a:hover{color:var(--amberdeep)}
+.empty{background:var(--tint);border:1px dashed var(--line);border-radius:10px;padding:18px 20px;color:var(--slate)}
+.talk{border-bottom:1px solid var(--line2);padding:14px 0}.talk small{color:var(--muted)}.talk h3{font-family:var(--head);color:var(--ink);margin:4px 0 6px}
+/* advisory: method */
+.advtabs{margin-top:-6px}
+.msteps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:4px 0 16px}
+.msteps .stb{min-width:0;font-size:13.5px;padding:9px 10px;line-height:1.25}
+.msteps .stb .sn{display:block;margin:0 0 6px}
+.msteps .stb small{font-size:11.5px;margin-top:3px}
+@media (max-width:1100px){.msteps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.mpanel{border:1px solid var(--line);border-radius:12px;padding:20px 24px;background:#fff}
+.mhead{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:6px}
+.mhead .btn{white-space:nowrap;padding:8px 14px;font-size:14px}
+.mnav{display:flex;justify-content:space-between;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line2)}
+.mnav .btn{font-size:14px}
+tr.hlrow td{background:#FFFBEB}
+/* indicators context */
+.ctxrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:0 0 16px}
+.ctxcard{background:var(--tint);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.5}
+.ctxcard p{margin:6px 0}.ctxcard .xp-lab a{color:inherit}
+.lim{color:#7C2D12}
+/* control map */
+table.cmap{font-size:13.5px}table.cmap tr.rfrow{cursor:pointer}table.cmap tr.rfrow:hover td{background:#FFFBEB}
+/* seam test */
+.stin{width:100%;font:inherit;font-size:15px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:#fff;resize:vertical}
+.stin[readonly]{background:#F8FAFC;color:var(--ink);border-color:var(--line2)}
+.stl{display:block;font:700 12px var(--head);color:var(--slate);margin:8px 0 0}.stl textarea{margin-top:4px;font-weight:400}
+.stq{margin:18px 0 0}.stq.locked .strow{opacity:.5}
+.strow{display:flex;justify-content:space-between;gap:14px;align-items:center;border-bottom:1px solid var(--line2);padding:10px 0;font-size:15px}
+.strow span{color:var(--slate);font-size:14px}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden;flex-shrink:0}
+.seg button{border:none;background:#fff;padding:7px 11px;font:600 13px var(--sans);color:var(--ink);cursor:pointer;border-left:1px solid var(--line2)}
+.seg button:first-child{border-left:none}
+.seg button:disabled{cursor:not-allowed}
+.seg button.on.no{background:var(--ink);color:#fff}.seg button.on.yes{background:var(--amber);color:#fff}.seg button.on.unk{background:#64748B;color:#fff}
+.stf{border-radius:10px;padding:14px 18px;margin:18px 0 0;border:1.5px solid var(--line)}
+.stf .stft{font:700 20px/1.3 var(--head);color:var(--ink);margin-bottom:6px}
+.stf.adv{background:#FFF7ED;border-color:var(--amber)}.stf.adv .stft{color:#7C2D12}
+.stf.nar{background:#F0FDF4;border-color:#86EFAC}.stf.nar .stft{color:var(--green)}
+.stf.pre{background:var(--tint)}
+.stf.pend .stft{color:var(--muted);font-size:16px}
+.stf p{margin:6px 0;font-size:15px}
+/* assessment record */
+.rectools{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line2);padding:10px 0 12px;margin-bottom:10px}
+.recmode{font-size:14.5px;color:var(--slate);margin-bottom:8px}
+.recbtns{display:flex;flex-wrap:wrap;gap:8px}.recbtns .btn{padding:8px 13px;font-size:14px}
+.recprog{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.recprog a{font-size:12.5px;text-decoration:none;color:var(--slate);border:1px solid var(--line2);border-radius:999px;padding:3px 10px 3px 4px;display:inline-flex;gap:6px;align-items:center}
+.recprog a span{width:18px;height:18px;border-radius:50%;background:var(--tint);font:700 11px/18px var(--head);text-align:center;color:var(--slate)}
+.recprog a.part span{background:var(--amberwash);color:#7C2D12}.recprog a.full span{background:var(--greenwash);color:var(--green)}
+.rtitle{display:block;font:700 12px var(--head);color:var(--slate);margin:10px 0 8px}
+.rtitle input{display:block;width:100%;margin-top:4px;font:700 18px var(--head);padding:8px 10px;border:1.5px solid var(--line);border-radius:8px}
+.rpart{border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0;scroll-margin-top:150px}
+.rph{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.rph b{font-family:var(--head);font-size:18px;color:var(--ink)}.rph a{font-size:13.5px;text-decoration:none}
+.rpn{display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:700 13px/26px var(--head);text-align:center;margin-right:10px}
+.rfields{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
+.rfields label,.wide1{display:block;font:700 12px var(--head);color:var(--slate)}
+.rfields label.wide,.wide1{grid-column:1/-1}.wide1{margin-top:10px}
+.rpart input,.rpart textarea,.rpart select{display:block;width:100%;margin-top:4px;font:400 14.5px var(--sans);padding:7px 9px;border:1.5px solid var(--line);border-radius:7px;background:#fff;color:var(--body);resize:vertical}
+.rpart input:focus,.rpart textarea:focus,.rpart select:focus,.stin:focus{outline:none;border-color:var(--amber)}
+table.rtab{font-size:13.5px}table.rtab td{padding:4px;vertical-align:top}table.rtab td:first-child{font-weight:400}
+table.rtab textarea,table.rtab input,table.rtab select{margin-top:0;min-width:120px;font-size:13.5px}
+.rdel{border:none;background:none;color:var(--muted);cursor:pointer;font-size:14px;padding:6px}.rdel:hover{color:#B91C1C}
+.radd{margin-top:6px}
+.rcheck{font-size:14px;color:var(--slate);background:var(--tint);border-radius:8px;padding:8px 12px;margin:12px 0 0}
+/* reduction */
+.rdch{display:flex;gap:8px;align-items:flex-start;border:1.5px solid var(--line);border-radius:9px;padding:9px 11px;margin:0 0 6px;font-size:14.5px;cursor:pointer;background:#fff}
+.rdch.on{border-color:#475569;background:#F1F5F9}.rdch input{margin-top:4px}
+.ifrow span.ra{color:#475569}.ifrow span.ru{color:#B45309;font-weight:600}
+ul.rdl{padding-left:18px;margin:6px 0}ul.rdl li{margin:0 0 8px;font-size:14.5px}ul.rdl .lim{display:block;font-size:13.5px}
+/* frameworks */
+.fwrow{display:grid;grid-template-columns:120px 1fr;gap:16px;border-bottom:1px solid var(--line2);padding:12px 0}
+.fwrow .fwid{font:700 15px var(--head);color:var(--amberdeep)}.fwrow .fwid.sm{font-size:14px;color:var(--ink)}
+.fwrow p{margin:2px 0 6px}.fwrow b{font-family:var(--head);color:var(--ink)}
+@media (max-width:860px){.xgrid,.rfields{grid-template-columns:1fr}.fwrow{grid-template-columns:1fr;gap:4px}.strow{flex-direction:column;align-items:flex-start}.mhead{flex-direction:column}}
+@media print{.rectools .recbtns,.rectools .recprog,.rdel,.radd,footer.attrib{display:none}.rectools{position:static}.rpart{break-inside:avoid}}
+
+.xcard{font-size:14.5px;line-height:1.5}
+
 </style>
 </head>
 <body>
@@ -309,9 +407,7 @@ function renderSide(route){
     <input id="search" type="search" placeholder="Search the series" value="${route.view==='search'?esc(route.q):''}" aria-label="Search"/>
     <div class="navgroup">THE SERIES</div>`;
   for (const d of DOCS.filter(x => !x.companion)) h += navDoc(d);
-  h += `<div class="navgroup">APPLIED COMPANION</div>`;
   for (const d of DOCS.filter(x => x.companion)) h += navDoc(d);
-  h += `<a class="navx${route.view==='reference'?' active':''}" href="#/explore/reference">Workflow, architecture, and seams</a>`;
   function navDoc(d){ let h = '';
     const pn = path.find(x => x.id === d.id);
     const num = pn ? (pn.n ? `<span class="pathnum">${pn.n}</span>` : `<span class="pathnum ref" title="Reference">·</span>`) : '';
@@ -322,15 +418,15 @@ function renderSide(route){
     }
     return h; }
   const xa = v => route.view === v ? ' active' : '';
+  const inX = XR.some(x => x.view === route.view);
   h += `<div class="navgroup">EXPLORE</div>
-    <a class="navx${xa('advisory')}" href="#/explore/advisory">The advisory case</a>
-    <a class="navx${xa('paths')}" href="#/explore/paths">Reading paths</a>
-    <a class="navx${xa('indicators')}" href="#/explore/indicators">Indicator catalogue</a>
+    <a class="navx${route.view==='explorers'||inX?' active':''}" href="#/explorers">Explorers <span class="navcount">${XR.length}</span></a>
     <a class="navx${xa('glossary')}" href="#/glossary">Glossary</a>
-    <div class="navgroup">EXPLORE THE FOUNDATION</div>
-    ${FX_ORDER.map(k => `<a class="navx${xa(k)}" href="#/explore/${k}">${esc(FX[k].title)}</a>`).join('')}
-    
-    <div class="navgroup">&nbsp;</div><a class="navx${xa('about')}" href="#/about">About the author</a>
+    <a class="navx${xa('paths')}" href="#/explore/paths">Reading paths</a>
+    <div class="navgroup">MORE</div>
+    <a class="navx${xa('writing')}" href="#/writing">Writing</a>
+    <a class="navx${xa('talks')}" href="#/talks">Talks</a>
+    <a class="navx${xa('about')}" href="#/about">About the author</a>
     <div class="edition">Reading edition ${X.version}. The PDF editions are the citable record of the series; this edition is for reading and exploration.</div>`;
   const side = $('#side'); side.innerHTML = h;
   const si = $('#search');
@@ -348,18 +444,14 @@ function home(){
       <p class="s">An introduction, a foundation, and three parts. Together they move from what identity security governs, to why that is not enough, to where the problem forms, to how an organization finds it.</p>
     </div><img class="hart" src="${X.art.intro}" alt=""/></div></section>
     <div class="wrap wide">
-      <div class="webnote"><b>Interactive in this edition.</b> Alongside the full text of the series, this web edition adds components the PDFs cannot carry: <a href="#/explore/advisory">the advisory case</a> with its environment toggle, <a href="#/explore/indicators">the indicator catalogue</a>, <a href="#/explore/cycle">the Foundation explorers</a>, <a href="#/explore/reference">the applied companion’s workflow and architecture</a>, reading paths, and a glossary that explains each term where it appears. The PDF editions remain the citable record.</div>
+      <div class="webnote"><b>Interactive in this edition.</b> Alongside the full text of the series, this web edition adds what the PDFs cannot carry: <a href="#/explorers">${XR.length} explorers</a> that let a reader work the series’ tables and figures, reading paths, and a glossary that explains each term where it appears. The PDF editions remain the citable record.</div>
       <div class="paths"><span class="lbl">READ AS</span>${chips}<button class="chip${!state.path?' on':''}" data-path="">The whole series</button></div>
       <div class="cards">${cards}</div>
       <p class="seen" id="pathnote"></p>
       <p><a class="btn" id="startbtn" href="#/">Start reading</a></p>
       <div class="companion"><img src="${X.covers.ref}" alt=""/><div><div class="lab">APPLIED COMPANION · OUTSIDE THE SERIES NUMBERING</div><div class="tit">Agent-Mediated Sensitive Reporting</div><p>A reference architecture and identity workflow for an AI agent that reads sensitive data. It applies the series to a designed system: every interface is a seam, and every failure test checks one.</p><p><a class="btn" href="#/explore/reference">Explore the reference case</a> <a class="btn ghost" href="#/ref">Read the paper</a></p></div></div>
-      <div class="explore">
-        <a class="xcard" href="#/explore/advisory"><b>The advisory case</b>Switch between Part I’s two environments and the Part III control, and watch each seam preserve, narrow, or change capability adversely.</a>
-        <a class="xcard" href="#/explore/indicators"><b>Indicator catalogue</b>Filter identity security risk indicators by family, by the role they play in an assessment, by adverse direction, and by reassessment trigger.</a>
-        <a class="xcard" href="#/explore/cycle"><b>The Foundation, explorable</b>The anatomy of an access relationship, four lenses on a path, the operating discipline and the four states of a change, agent operating patterns, and signals to measures.</a>
-        <a class="xcard" href="#/glossary"><b>Glossary</b>Every term the series defines, once, with the document and section that define it. Terms are also explained wherever they appear.</a>
-      </div>
+      <div class="xhead"><h2>Explorers</h2><a href="#/explorers">All ${XR.length} explorers →</a></div>
+      <div class="explore">${['seamtest','record','advisory','frameworks'].map(id => { const x = XR.find(y => y.id === id); return `<a class="xcard" href="${xHref(x)}"><span class="xg">${esc(XG[x.group][0])}</span><b>${esc(x.title)}</b>${esc(x.q)}</a>`; }).join('')}</div>
       <p class="note">Each document stands on its own. Numbers on the cards give the reading order for the selected path; a dashed circle marks a document to consult as a reference.</p>
     </div>`;
 }
@@ -412,7 +504,7 @@ function section(d, s){
     ${pathbar()}
     <div class="dochead"><img class="secart" src="${X.art[d.id]}" alt=""/>${s.kicker ? `<div class="kick">${esc(d.label.toUpperCase())} · ${esc(secLabel(s).toUpperCase())}</div>` : `<div class="kick">${esc(d.label.toUpperCase())}</div>`}
     <h1 class="title">${esc(s.title)}</h1></div>
-    ${d.id==='found' ? FX_ORDER.filter(k => FX[k].sec === s.id).map(k => `<a class="excall" href="#/explore/${k}"><span>Explore this section interactively: <b>${esc(FX[k].title)}</b></span><span>→</span></a>`).join('') : ''}
+    ${XR.filter(x => x.src.some(r => r[0] === d.id && r[1] === s.id)).map(x => `<a class="excall" href="${xHref(x)}"><span>Explore this section interactively: <b>${esc(x.title)}</b>${x.isNew?' <span class="newtag">NEW</span>':''}</span><span>→</span></a>`).join('')}
     ${d.companion && s.id==='summary' ? compNote() : ''}<div class="content">${s.html}</div>${pager(d.id, s.id)}</div>`;
 }
 function glossaryView(){
@@ -433,9 +525,65 @@ function pathsView(){
 /* ---------- advisory case explorer ---------- */
 const ENV = X.advisory;
 let envSel = 'B', seamSel = 2;
+const ADV_TABS = [['','Two environments','Part I and Part II: the same grants, different outcomes'],['method','Through the method','Part III: the case in all seven steps']];
+const advTabBar = t => `<div class="envbar advtabs">${ADV_TABS.map(x => `<button data-advtab="${x[0]}" class="${(t||'')===x[0]?'on':''}">${x[1]}<small>${x[2]}</small></button>`).join('')}</div>`;
+function advBindTabs(){ document.querySelectorAll('[data-advtab]').forEach(b => b.onclick = () => { location.hash = '#/explore/advisory' + (b.dataset.advtab ? '/' + b.dataset.advtab : ''); }); if (route().tab === 'method') paintMethod(); }
+const MS = [
+  {n:'Scope the consequence', sec:'s2', q:'Which outcome, precisely, is being examined?', out:'The consequence statement',
+   body:`<blockquote>Restricted transaction-level records become available to the external advisory team through work initiated by the executive’s request, beyond the purpose of providing synthesized findings. Tested across the agent platform, the data service, and the collaboration service during the assessment period.</blockquote>`,
+   tab:[['Element','In the advisory case'],['Who initiates','The executive, through the approved agent'],['What is affected','Restricted transaction-level records'],['What action','Publication'],['To whom, or with what effect','The external advisory team'],['Against what purpose','Providing synthesized findings, not source records'],['Within what scope','The agent platform, data service, and collaboration service, during the assessment period']],
+   note:'The statement names an outcome rather than a mechanism, states the purpose, and assumes no attacker. Its owner, the executive responsible for the advisory engagement, is named now, because the eventual judgment of acceptability belongs to whoever owns the purpose.'},
+  {n:'Trace the path', sec:'s3', q:'By what route could that outcome be reached?', out:'The recorded path',
+   body:`<p>The trace runs backward from the collaboration service’s sharing record and forward from the executive’s request. The forward trace finds four tools the agent can call: a summary retrieval, a raw-record retrieval, a bulk-export query that can also return records, and a publication operation. The route lies where the two traces meet.</p>`,
+   tab:[['Link','Kind','Whose authority','Grade'],['Executive → agent','Delegation: the task carries the executive’s purpose','The executive’s','Configured'],['Agent → data service (raw-record retrieval or bulk-export query)','Invocation','The data service’s (the agent inherits nothing)','Configured'],['Data service → financial records','Standing authority','The data service’s','Configured'],['Agent → collaboration service','Invocation','The collaboration service’s','Configured'],['Collaboration service → advisers','Standing authority','The collaboration service’s','Configured']],
+   note:'The records meet in the agent’s working context and become a stored result, the generated report, which no trace of calls between services would find. The purpose reaches the agent only as instruction text; the handling designation does not reach the report at all. One question stays open: could another connector also send documents outside the organization?'},
+  {n:'Test the seams', sec:'s4', q:'Where along the route did capability change for the worse?', out:'The seam findings',
+   tab:[['Seam','What crosses','Finding'],['1. Request → task','The executive’s purpose, but only as instruction text','Preserved. The purpose arrives, but nothing downstream can enforce it.'],['2. Agent → data service','A raw-record retrieval or bulk-export query under the data service’s authority','Adverse: expanded reachability. Records reach a context beyond the purpose.'],['3. Retrieved records → report','Content, without its handling designation','Adverse: weakened constraint. Identity Context Decay separates the content from its source.'],['4. Agent → collaboration service','A publication under the collaboration service’s authority','Adverse: combined authority. Retrieval and external sharing combine into a capability no single participant holds.']],
+   note:'Ownership is marked provisional: the rule that separates findings from source records belongs to neither service owner. Every finding rests on links graded configured, which identifies the test the next step should run.', link:['Run the seam test yourself','#/explore/seamtest']},
+  {n:'Assess the outcome', sec:'s5', q:'Is the reachable outcome legitimate, and how much does it matter?', out:'The outcome finding',
+   body:`<p><b>Reachability.</b> A two-environment comparison holds identity posture constant and varies one condition. As configured, synthetic restricted records reach a test recipient. With the publication operation requiring the handling designation, they are rejected. Reachability is demonstrated, and the publication rule is the decisive condition.</p>`,
+   tab:[['Question','Finding'],['Legitimacy','Outside the purpose: synthesized findings, not source records'],['Materiality','Commercially sensitive records; once outside the organization, the disclosure cannot be reversed'],['Safeguards','Nothing on the path evaluates classification, content, recipient, and purpose together'],['Likelihood','Only an ordinary advisory task in which the agent chooses the raw retrieval'],['Impact','Significant and irreversible']],
+   det:'Reachable and adverse', note:'The five findings are stated, not converted into a score. The executive accountable for the engagement confirms the legitimacy judgment, because it turns on purpose.'},
+  {n:'Act', sec:'s6', q:'What does the purpose need, and where should the control sit?', out:'Decisions in the record',
+   body:`<p><b>Target.</b> The advisers must still receive findings; they must not receive source records. Removing the agent’s access or disconnecting the collaboration service would end the exposure and the legitimate work with it.</p>`,
+   tab:[['Consideration','Purpose-bound retrieval (seam 2)','Designation at publication (seam 4)'],['Close to enforcement?','Yes','Yes'],['Covers every mapped route?','No: the bulk-export query can still return records','Yes: no other mapped way to send documents out'],['Preserves the legitimate function?','Yes','Yes'],['Durable as tools are added?','Weaker','Stronger: evaluates the governing condition directly'],['Has an owner?','The data-service owner','The collaboration-service owner'],['Verifiable?','Yes','Yes, and the comparison has already shown that it works']],
+   note:'The outcome owner decides; the collaboration-service owner makes the change; security coordinates the evidence. Asking who owns the handling rule confirms the provisional ownership finding as adverse, so assigning that ownership becomes the second action.'},
+  {n:'Evidence the result', sec:'s7', q:'What did the changes achieve, and how far does that conclusion reach?', out:'The completed assessment record',
+   tab:[['State','What it establishes','Kind of claim','In the advisory case'],['Requested','A decision to change was recorded','Administrative: changed','The outcome owner’s decision to require the designation at publication'],['Accepted','The target system holds the change','Administrative: changed','The collaboration service’s configuration shows the new rule'],['Applied','The enforcement point acts on it','Operational: enforced','The decision log shows documents without the designation rejected'],['Confirmed','The outcome is no longer reachable, within stated limits','Evidentiary: confirmed','The rerun comparison rejects synthetic records through both record-returning operations']],
+   body2:`<p><b>Assurance statement.</b> Within the agent platform, data service, and collaboration service, for work initiated through the approved agent, through both mapped record-returning operations and the collaboration service’s external-sharing operation, against restricted transaction-level records, for publication to the external advisory team, during the confirmation period, enforcement evidence at the publication operation supports the finding that documents lacking the handling designation are rejected, <mark>subject to the limit that whether any other connector can send documents externally was not established.</mark></p>`, link:['Work the kinds of evidence','#/explore/claims']},
+  {n:'Revisit', sec:'s8', q:'Which change would reopen which part of the assessment?', out:'Dependencies and triggers', deps:true,
+   note:'Reassessment follows change, not the calendar. Monitoring attaches to the conditions that make the outcome reachable: that the publication rule remains in force, and whether any operation can deliver documents outside the organization.'}
+];
+const MS_DEPS = [['A new operation that can send documents externally',1,'Section 3: extend the recorded path'],['The publication rule requiring the designation',2,'Section 4: retest seam 4'],['The owner of the handling rule',4,'Section 6: reconfirm decision rights'],['The advisers’ permitted recipient list',3,'Section 5: reassess legitimacy'],['The bulk-export query',2,'Section 4: retest seam 2']];
+let msSel = 0, msDep = -1;
+const tbl = (rows, hl) => `<div class="tablewrap"><table><tr>${rows[0].map(c => `<th>${esc(c)}</th>`).join('')}</tr>${rows.slice(1).map((r,i) => `<tr${hl&&hl(r,i)?' class="hlrow"':''}>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+function methodView(){
+  return `<div id="msteps" class="msteps"></div><div id="mpanel"></div>`;
+}
+function paintMethod(){
+  $('#msteps').innerHTML = MS.map((s,i) => `<button class="stb${i===msSel?' on':''}${i<msSel?' done':''}" data-i="${i}"><span class="sn">${i+1}</span>${esc(s.n)}<small>${esc(s.out)}</small></button>`).join('');
+  document.querySelectorAll('#msteps .stb').forEach(b => b.onclick = () => { msSel = +b.dataset.i; msDep = -1; paintMethod(); });
+  const s = MS[msSel];
+  let p = `<div class="mhead"><div><div class="xp-lab">STEP ${msSel+1} OF 7 · PART III, SECTION ${Number(s.sec.slice(1))}</div><h3 class="ph">${esc(s.n)}</h3><p class="pq">${esc(s.q)}</p></div><a class="btn ghost" href="#/p3/${s.sec}">Read Section ${Number(s.sec.slice(1))}</a></div>`;
+  if (s.body) p += s.body;
+  if (s.tab) p += tbl(s.tab);
+  if (s.det) p += `<div class="outcome yes">● Determination: ${esc(s.det)}</div>`;
+  if (s.body2) p += s.body2;
+  if (s.deps) p += `<p>Each finding depends on conditions. Select one to see which part of the assessment its change would reopen, and only that part.</p>${MS_DEPS.map((d,i) => `<button class="ifrow${msDep===i?' on':''}" data-d="${i}"><b>${esc(d[0])}</b><span>${esc(d[2])}</span></button>`).join('')}${msDep>=0?`<p class="seen" style="margin-top:12px">A change here resumes the assessment at step ${MS_DEPS[msDep][1]+1}, <a href="#" id="mjump">${esc(MS[MS_DEPS[msDep][1]].n)} →</a></p>`:''}`;
+  if (s.note) p += `<p class="seen">${esc(s.note)}</p>`;
+  if (s.link) p += `<p><a href="${s.link[1]}">${esc(s.link[0])} →</a></p>`;
+  p += `<div class="mnav">${msSel>0?`<button class="btn ghost" id="mprev">← ${esc(MS[msSel-1].n)}</button>`:'<span></span>'}${msSel<6?`<button class="btn" id="mnext">${esc(MS[msSel+1].n)} →</button>`:'<a class="btn" href="#/explore/record">Open the full assessment record →</a>'}</div>`;
+  $('#mpanel').innerHTML = `<div class="mpanel">${p}</div>`;
+  const pv = $('#mprev'), nx = $('#mnext'), mj = $('#mjump');
+  if (pv) pv.onclick = () => { msSel--; paintMethod(); }; if (nx) nx.onclick = () => { msSel++; paintMethod(); };
+  if (mj) mj.onclick = e => { e.preventDefault(); msSel = MS_DEPS[msDep][1]; msDep = -1; paintMethod(); };
+  document.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { msDep = +b.dataset.d; paintMethod(); });
+}
 function advisoryView(){
+  const t = route().tab;
+  if (t === 'method') return `<div class="wrap wide"><div class="kick">EXPLORE</div><h1 class="title">The advisory case</h1><p>Part III runs the advisory case through all seven steps of its method. Each step produces one part of a single assessment record. Select a step.</p>${advTabBar('method')}${methodView()}</div>`;
   return `<div class="wrap wide"><div class="kick">EXPLORE</div><h1 class="title">The advisory case</h1>
-    <p>${ENV.intro}</p>
+    ${advTabBar('')}<p>${ENV.intro}</p>
     <div class="envbar">${ENV.envs.map(e => `<button data-env="${e.id}" class="${envSel===e.id?'on':''}">${esc(e.name)}<small>${esc(e.short)}</small></button>`).join('')}</div>
     <svg id="diagram" viewBox="0 0 1042 320" role="img" aria-label="The advisory case path and its four seams"></svg>
     <div id="outcome"></div>
@@ -445,7 +593,7 @@ function advisoryView(){
 }
 function paintAdvisory(){
   const e = ENV.envs.find(x => x.id === envSel);
-  document.querySelectorAll('.envbar button').forEach(b => b.classList.toggle('on', b.dataset.env === envSel));
+  document.querySelectorAll('[data-env]').forEach(b => b.classList.toggle('on', b.dataset.env === envSel));
   const nodes = ENV.nodes, col = {adverse:'#D97706', narrowed:'#16A34A', preserved:'#94A3B8'};
   let s = '<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>';
   const W = 150, H = 92, Y = 70;
@@ -490,7 +638,29 @@ function indicatorsView(){
       <select id="ft"><option value="">Any trigger</option>${X.triggers.map((t,i) => `<option value="${i+1}"${fTrig===String(i+1)?' selected':''}>${i+1}. ${esc(t)}</option>`).join('')}</select>
       <input id="fq" type="search" placeholder="Search indicators" value="${esc(fQ)}"/>
       <span class="count" id="icount"></span>
-    </div><div id="fams"></div></div>`;
+    </div><div id="indctx"></div><div id="fams"></div></div>`;
+}
+/* Part III, Section 9: the six roles and the direction pairings */
+const IND_ROLE = {Scope:['§2 Scope the consequence','s2','Access to sensitive data without justification; paths to administrative control planes; unexpected application consent; near misses','Become the consequence statement'],
+  Trace:['§3 Trace the path','s3','Nested group membership; impersonation rights; trust between workloads; observed activity, which can raise a link’s grade','Establish that a link is executable'],
+  Test:['§4 Test the seams','s4','Any indicator raised against a participant that crosses a seam','Supply the finding, which is judged against purpose'],
+  Assess:['§5 Assess the outcome','s5','Threat and compromise indicators (likelihood); classification and sensitivity (materiality)','Decide legitimacy, which belongs to the owner of the purpose'],
+  Limit:['§5 and §7','s7','Missing telemetry, decision records, or enforcement evidence','Be recorded as exposure; a visibility gap is unresolved, never adverse'],
+  Revisit:['§8 Revisit','s8','Indicator events that match the nine triggers','Substitute for monitoring the outcome rather than the removed object']};
+const DIR_FAM = {'Expanded reachability':'Excessive entitlements; nested group exposure; transitive privilege; access across environments; excessive OAuth scopes',
+  'Weakened constraint':'Missing contextual authorization criteria; stale attributes used in decisions; unvalidated external attributes; incorrect token audience',
+  'Combined authority':'Unrestricted service-account impersonation; excessive delegated authority; delegation between agents; identities able to assume several privileged roles',
+  'Degraded lineage':'Missing attribution of the delegation chain; agents without a unique identity; shared accounts; workloads not correlated to identities',
+  'Persistence':'Dormant and orphaned accounts; authority persisting beyond task completion; workload identities outliving their workloads; long-lived credentials',
+  'Fragmented ownership':'Identities, credentials, and agents without accountable owners; external identities without sponsors; remediation without an owner',
+  'Impaired reduction or revocation':'Access continuing after revocation; failed deprovisioning; delayed propagation of revocation; delegated authority that cannot be revoked'};
+const SEAM_Q = {'Expanded reachability':'Can the capability now reach something beyond the purpose?','Weakened constraint':'Has a constraint that governed the capability stopped governing it here?','Combined authority':'Do authorities combine here into more than the original grant allowed?','Degraded lineage':'Can the action still be traced to its originating authority and purpose?','Persistence':'Can the capability outlast its purpose?','Fragmented ownership':'Is anyone able to constrain this seam’s contribution?','Impaired reduction or revocation':'Could this contribution be narrowed or ended reliably?'};
+function paintIndCtx(){
+  let h = '';
+  if (fRole){ const r = IND_ROLE[fRole]; h += `<div class="ctxcard"><div class="xp-lab">ROLE: ${esc(fRole.toUpperCase())} · PART III, <a href="#/p3/${r[1]}">${esc(r[0])}</a></div><p><b>Example indicators:</b> ${esc(r[2])}.</p><p class="lim"><b>What it cannot do:</b> ${esc(r[3])}.</p></div>`; }
+  if (fDir) h += `<div class="ctxcard"><div class="xp-lab">DIRECTION: ${esc(fDir.toUpperCase())} · <a href="#/p3/s9">PART III, SECTION 9</a></div><p><b>The question at the seam:</b> ${esc(SEAM_Q[fDir])}</p><p><b>Indicator families that prompt a test:</b> ${esc(DIR_FAM[fDir])}.</p><p class="lim">The pairing locates the test; it does not anticipate the finding. <a href="#/explore/seamtest">Run the seam test →</a></p></div>`;
+  if (!fRole && !fDir) h = `<p class="seen">Choose a role to see the step of the method it serves and the limit that keeps it from being read as a finding (Part III, Section 9). Choose a direction to see the question it asks at a seam.</p>`;
+  $('#indctx').innerHTML = `<div class="ctxrow">${h}</div>`;
 }
 function paintIndicators(){
   const q = fQ.toLowerCase();
@@ -503,6 +673,7 @@ function paintIndicators(){
       return `<div class="fam"><h3>${esc(f.family)}</h3><div class="meta">${f.roles.map(r => `<span class="tag role">${r}</span>`).join('')}${f.directions.map(r => `<span class="tag dir">${esc(r)}</span>`).join('')}${f.triggers.map(t => `<span class="tag" title="${esc(X.triggers[t-1])}">Trigger ${t}</span>`).join('')}</div>
         <div class="ind">${items.map(i => `<span class="${q && i.toLowerCase().includes(q)?'hit':''}">${esc(i)}</span>`).join('')}</div></div>`;
     }).join('');
+  paintIndCtx();
   $('#fams').innerHTML = html || '<p>No family matches these filters.</p>';
   $('#icount').textContent = `${shown} indicators shown`;
 }
@@ -567,6 +738,7 @@ cycle: {
   ],
   cases: [
     {id:'workload', name:'Removing a workload’s excess authority', from:['Section 6','#/found/s6'], ev:['A reduction request to remove administrative authority the workload no longer needs, after its owner and required operations are established','The storage platform records the permission change against the workload’s role','The storage platform denies the administrative operations, as its decision log shows; credential and session behavior are examined for access established earlier','For this workload, against this storage environment, during this period, the administrative operations it no longer needs are denied at the storage platform']},
+    {id:'advisory', name:'Requiring the designation at publication', from:['Part III, Section 7','#/p3/s7'], ev:['The outcome owner’s decision to require the handling designation at publication','The collaboration service’s configuration record shows the new publication rule','The decision log shows documents without the designation being rejected','The rerun comparison rejects synthetic records sent through both record-returning operations; whether any other connector can send documents externally is stated as a limit']},
     {id:'incident', name:'Closing an identity incident', from:['Section 9','#/found/s9'], ev:['Disable the identity, terminate sessions, and revoke or rotate the affected credentials','The identity provider disables the account; the credential store records the rotation','Each enforcement point refuses the identity: sessions terminated, tokens rejected, delegation and role assumption revoked','Residual access is evaluated through every remaining route within scope. A disabled account is object revocation; capability revocation is the claim that the capability is no longer exercisable (Part II).']}
   ]
 },
@@ -620,7 +792,8 @@ function fxView(k){
   if (k === 'cycle') h += `<div class="xp-grid" style="grid-template-columns:380px 1fr"><svg id="cyc" viewBox="0 0 380 380" style="width:100%;height:auto"></svg><div id="fxp"></div></div><div id="fxp2"></div>`;
   if (k === 'patterns') h += `<div class="xp-grid" style="grid-template-columns:300px 1fr"><div>${f.list.map((p,i) => `<button class="node pl" data-i="${i}" style="display:block;width:100%;text-align:left;margin-bottom:6px">${esc(p.n)}</button>`).join('')}</div><div id="fxp"></div></div>`;
   if (k === 'ladder') h += `<div class="xp-grid"><div id="lad"></div><div class="panel" id="fxp"></div></div>`;
-  if (k === 'claims') h += `<div id="clm"></div><div class="panel" id="fxp" style="position:static;margin-top:16px"></div><p class="seen">See the same three claims at work in <a href="#/explore/advisory">the advisory case</a>, and the four states of a change in <a href="#/explore/cycle">the operating discipline</a>.</p>`;
+  if (k === 'claims') h += `<div id="clm"></div><div class="panel" id="fxp" style="position:static;margin-top:16px"></div><p class="seen">See the same three claims at work in <a href="#/explore/advisory">the advisory case</a>, and the four states of a change in <a href="#/explore/cycle">the operating discipline</a>.</p>
+    <div class="xp-lab" style="margin-top:34px">IN PART III · CLAIMS, THE EVIDENCE THAT SUPPORTS THEM, AND THE OVERREACH TO AVOID</div><p>Part III adds the outcomes of action to the three kinds of claim, and names the claim before reading the evidence. Select a claim to see the overreach that turns accurate evidence into an unsupported conclusion, and how the advisory case meets it (<a href="#/p3/s7">Part III, Section 7</a>).</p><div id="clm2"></div>`;
   return h + fxNav(k);
 }
 function fxPaint(k){
@@ -675,7 +848,7 @@ function fxPaint(k){
     $('#fxp').innerHTML = p;
     if (g.states){
       const C = f.cases.find(x => x.id === fxSel.caseId), si = fxSel.state, S = f.states[si];
-      $('#fxp2').innerHTML = `<div class="xp-lab" style="margin-top:26px">THE FOUR STATES OF A CHANGE · WORKED CASE</div><div class="envbar">${f.cases.map(c => `<button data-c="${c.id}" class="${c.id===C.id?'on':''}">${esc(c.name)}<small>Foundation, ${esc(c.from[0])}</small></button>`).join('')}</div>
+      $('#fxp2').innerHTML = `<div class="xp-lab" style="margin-top:26px">THE FOUR STATES OF A CHANGE · WORKED CASE</div><div class="envbar">${f.cases.map(c => `<button data-c="${c.id}" class="${c.id===C.id?'on':''}">${esc(c.name)}<small>${c.from[0].startsWith('Part') ? '' : 'Foundation, '}${esc(c.from[0])}</small></button>`).join('')}</div>
         <div class="states">${f.states.map((x,i) => `<button class="stb${i===si?' on':''}${i<si?' done':''}" data-i="${i}"><span class="sn">${i+1}</span>${esc(x.n)}<small>${esc(x.claim)} · ${esc(x.kind)}</small></button>`).join('<span class="sarr">→</span>')}</div>
         <div class="claims" style="grid-template-columns:1.3fr 1fr 1fr"><div class="${si===3?'diff':''}"><b>In this case</b>${esc(C.ev[si])}</div><div><b>Establishes</b>${esc(S.est)}</div><div><b>Does not establish</b>${esc(S.not)}</div></div>
         <p class="seen">A confirmation is a bounded claim, holding for a stated scope, subject or principal, path, resource, action, and period (Part II, Section 6). The claim kinds are set out in <a href="#/explore/claims">Section 11</a>; read the case in <a href="${C.from[1]}">${esc(C.from[0])}</a>.</p>`;
@@ -702,6 +875,16 @@ function fxPaint(k){
     document.querySelectorAll('#clm .node').forEach(b => b.onclick = () => { fxSel.claims = b.dataset.c; fxPaint('claims'); });
     const c = f.list.find(x => x[0] === fxSel.claims);
     $('#fxp').innerHTML = `<div class="xp-lab">${esc(c[1].toUpperCase())} CLAIM</div><h3 class="ph">${esc(c[0])}</h3><p class="pq">${esc(c[2])}</p><p><b>Representative evidence:</b> ${esc(c[3])}</p>${c[0]==='Available'?`<p class="seen">${esc(f.avail)}</p>`:''}`;
+    const P3C = [['Administrative: assigned, changed','Governance and configuration records','Treating a changed object as a changed capability','The configuration record shows the publication rule changed; the governance record shows the handling rule has an owner.'],
+      ['Operational: available, used, enforced','The recorded path at its grades; execution logs; decision records at the control point','Treating a relationship as executable, or no use as no capability','The collaboration service’s decision log shows documents without the designation rejected: enforced.'],
+      ['Evidentiary: confirmed','A bounded conclusion that rests on the claims above','Claiming beyond the tested scope or period','The rerun comparison, stated in the assurance statement together with its limit.'],
+      ['Reduction','Enforcement evidence that the outcome is narrowed or denied','Generalizing from one route to all routes','Both record-returning operations were tested; both attempts were rejected at publication. An untested route is stated as outside the claim.'],
+      ['Revocation','Enforcement evidence across every route, and removal of anything the path created','Treating one revocation event as termination','Not claimed. The case needs reduction, not revocation (Part III, Section 6).'],
+      ['Residual condition','A record of what remains, what it permits, and who accepted it','Calling an open condition resolved','Whether any other connector can send documents externally: recorded with what it could permit and who will resolve it, by when.']];
+    if (fxSel.p3c == null) fxSel.p3c = 3;
+    const pc = P3C[fxSel.p3c];
+    $('#clm2').innerHTML = `<div class="xp-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)"><div>${P3C.map((r,i) => `<button class="node p3c${i===fxSel.p3c?' on':''}" data-i="${i}" style="display:block;width:100%;text-align:left;margin-bottom:6px">${esc(r[0])}</button>`).join('')}</div><div class="panel" style="position:static"><div class="xp-lab">CLAIM</div><h3 class="ph">${esc(pc[0])}</h3><p><b>Evidence that can support it:</b> ${esc(pc[1])}</p><div class="failcard" style="margin:12px 0"><div class="xp-lab">OVERREACH TO AVOID</div>${esc(pc[2])}</div><div class="xp-lab">IN THE ADVISORY CASE</div><p>${esc(pc[3])}</p></div></div>`;
+    document.querySelectorAll('.p3c').forEach(b => b.onclick = () => { fxSel.p3c = +b.dataset.i; fxPaint('claims'); });
   }
 }
 function bindFam(){ document.querySelectorAll('[data-fam]').forEach(a => a.onclick = () => { fQ = a.dataset.fam; }); }
@@ -714,6 +897,7 @@ function fxBind(k){
 
 /* ---------- applied companion: reference case explorer ---------- */
 const RF = X.ref; const rfC = Object.fromEntries(RF.comps.map(c => [c.id, c])); const rfS = Object.fromEntries(RF.steps.map(s => [s.id, s])); const rfI = Object.fromEntries(RF.ifaces.map(i => [i.id, i]));
+let rfOwner = '';
 let rf = {step:'4', comp:'gw', iface:'i11', fail:-1, light:'4'};
 const PLN = {gov:['Governance plane','Decides who may hold what, before any request',56], acc:['Access runtime plane','Decides what may happen now, per request',232], exe:['Execution plane','Does the work; holds no standing access',408], dat:['Data and protection plane','Enforces the analyst’s rights and what may leave',584]};
 const STAT = {bought:'Bought and configured', build:'Built in-house', pending:'Full function awaits a standard', agent:'Built in-house: the agent'};
@@ -721,8 +905,8 @@ function rfGo(tab){ const h = '#/explore/reference/' + tab; if (location.hash ==
 function rfPos(){ const P = {}, n = {gov:0, acc:0, exe:0, dat:0}, X0 = [40,214,388,562], T = {gov:88, acc:264, exe:440, dat:616};
   RF.comps.forEach(c => { if (c.plane === 'obs') P[c.id] = {x:24, y:760, w:712, h:56}; else { P[c.id] = {x:X0[n[c.plane]++], y:T[c.plane], w:158, h:88}; } }); return P; }
 function refView(tab){
-  tab = ['workflow','architecture','seams'].includes(tab) ? tab : 'workflow';
-  const tabs = [['workflow','Workflow','Phases 0, A and B; failure tests'],['architecture','Architecture','Five planes, components, interfaces'],['seams','Seams and tests','Each interface read as a seam']];
+  tab = ['workflow','architecture','seams','controls'].includes(tab) ? tab : 'workflow';
+  const tabs = [['workflow','Workflow','Phases 0, A and B; failure tests'],['architecture','Architecture','Five planes, components, interfaces'],['seams','Seams and tests','Each interface read as a seam'],['controls','Control map','Who decides, enforces, and owns each step']];
   let h = `<div class="wrap wide"><div class="crumb"><a href="#/">Series</a> › <a href="#/ref">Applied companion</a> › Explore</div>
     <div class="kick">APPLIED COMPANION · REFERENCE CASE</div><h1 class="title">Agent-mediated sensitive reporting</h1>
     <p>An enterprise role lets an HR compliance analyst invoke an AI agent that reads HRIS and Case Management data and returns a report. The design gives the agent no standing data rights: every request is authorized at runtime against the analyst, the registered agent, and the context, and enforced again at the gateway and the data. The views show the design as the paper states it. Whether a built system behaves that way is what <a href="#/p3">Part III</a> establishes: trace, test, and confirm.</p>
@@ -733,6 +917,7 @@ function refView(tab){
     <div class="xp-grid" style="grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)"><div><svg id="rfa" viewBox="0 0 760 880" style="width:100%;height:auto"></svg><div class="xp-lab" style="margin-top:14px">INTERFACES</div><div id="rfil"></div></div><div class="panel" id="rfp"></div></div>`;
   if (tab === 'seams') h += `<aside class="box" style="padding-bottom:14px"><div class="boxlabel">THE ADVISORY CASE, DESIGNED THE OTHER WAY</div><p>In Part I’s Environment B, retrieval returned raw records into the agent’s working context, the generated report lost its handling designation, and publication accepted any document. Here the corresponding seams are built to narrow: the source authorizes the analyst (<a href="#" data-if="i11">gateway → sources</a>), the release service re-labels from the inputs (<a href="#" data-if="i13">submit_report</a>), and the write is scoped to the analyst alone (<a href="#" data-if="i15">release → repository</a>). <a href="#/explore/advisory">Compare with the advisory case →</a></p></aside>
     <p class="seen">Each interface is a seam: one bounded system’s output becomes another’s input (<a href="#/p2/s3">Part II, Section 3</a>). For each, the reading gives what crosses, the adverse directions the design guards against, the control that narrows or preserves capability, the failure tests that check it, and the residual risk it still carries. These are statements of design intent, not findings.</p><div id="rfsl"></div>`;
+  if (tab === 'controls') h += `<p class="seen">The control and policy map from the companion, one row per step that decides something. Filter by policy owner, then select a row to open that step in the workflow (<a href="#/ref/control-and-policy-map">Control and policy map</a>).</p><div class="filters"><select id="rfo"><option value="">Any policy owner</option>${[...new Set(RF.steps.filter(s => s.cm).map(s => s.cm[3]))].sort().map(o => `<option${rfOwner===o?' selected':''}>${esc(o)}</option>`).join('')}</select><span class="count" id="rfoc"></span></div><div class="tablewrap"><table class="cmap" id="rfct"></table></div>`;
   return h + `<div class="pager"><a class="prev" href="#/ref"><small>← READ</small>The companion paper</a><a class="next" href="#/explore/advisory"><small>EXPLORE →</small>The advisory case</a></div></div>`;
 }
 function rfChips(ids, kind){ return ids.map(id => kind === 'c' ? `<button class="tag rfc" data-c="${id}">${esc(rfC[id].name)}</button>` : `<button class="tag dir rfi" data-i="${id}">${esc(rfI[id].label)}</button>`).join(' '); }
@@ -817,12 +1002,321 @@ function rfPaintS(){
 }
 function refBind(tab){
   document.querySelectorAll('.envbar button[data-tab]').forEach(b => b.onclick = () => rfGo(b.dataset.tab));
-  tab = ['workflow','architecture','seams'].includes(tab) ? tab : 'workflow';
+  tab = ['workflow','architecture','seams','controls'].includes(tab) ? tab : 'workflow';
   if (tab === 'workflow'){ rfPaintW(); $('#rff').onchange = e => { rf.fail = +e.target.value; if (rf.fail >= 0) rf.step = RF.fails[rf.fail].step; rfPaintW(); }; }
   if (tab === 'architecture'){ rfPaintA(); $('#rfl').onchange = e => { rf.light = e.target.value; rf.iface = null; rfPaintA(); }; }
   if (tab === 'seams') rfPaintS();
+  if (tab === 'controls'){ rfPaintC(); $('#rfo').onchange = e => { rfOwner = e.target.value; rfPaintC(); }; }
+}
+function rfPaintC(){
+  const rows = RF.steps.filter(s => s.cm && (!rfOwner || s.cm[3] === rfOwner));
+  $('#rfct').innerHTML = `<tr><th>Step</th><th>Question decided</th><th>Decided by</th><th>Enforced at</th><th>Policy owner</th><th>Evidence</th></tr>` + rows.map(s => `<tr class="rfrow" data-s="${esc(s.id)}"><td>${esc(s.id)} ${esc(s.name)}</td>${s.cm.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+  $('#rfoc').textContent = `${rows.length} steps`;
+  document.querySelectorAll('.rfrow').forEach(r => r.onclick = () => { rf.step = r.dataset.s; rf.fail = -1; rfGo('workflow'); });
 }
 
+
+/* ---------- NEW: the seam test (Part II, Section 3; Part III, Section 4) ---------- */
+const DIRS = Object.keys(SEAM_Q);
+const GOVDIRS = ['Persistence','Fragmented ownership','Impaired reduction or revocation'];
+const ADVP = 'Synthesized findings for the advisers, not source records';
+const ST = [
+  {g:'The advisory case, Environment B', n:'1. Request → task', p:ADVP, r:['The executive’s purpose, stated in the request','The executive’s purpose, but only as instruction text','The agent holds the task; nothing downstream can enforce the purpose'], a:{}, narrow:false, note:'Preserved. The purpose arrives, but nothing downstream can enforce it. The weakness becomes material downstream.'},
+  {g:'The advisory case, Environment B', n:'2. Agent → data service', p:ADVP, r:['The purpose: findings, not source records','A raw-record retrieval or bulk-export query, under the data service’s own authority; the agent inherits none of it','Raw records sit in the agent’s working context'], a:{'Expanded reachability':'yes'}, note:'Records reach a context beyond the purpose.'},
+  {g:'The advisory case, Environment B', n:'3. Retrieved records → report', p:ADVP, r:['Source records carry a classification and a handling rule','Content, without its handling designation. No call between services: a stored result','A generated report holds restricted detail and no handling designation'], a:{'Weakened constraint':'yes'}, note:'The handling rule stops governing the content. Identity Context Decay separates the content from its source. No trace of calls between services would find this seam.'},
+  {g:'The advisory case, Environment B', n:'4. Agent → collaboration service', p:ADVP, r:['A generated document in the agent’s context','A publication request, executed under the collaboration service’s own authority to share externally','The collaboration service can share any document with the advisers'], a:{'Combined authority':'yes'}, note:'Retrieval and external sharing combine into a capability no single participant holds. Ownership of the handling rule is marked provisional here, and Part III, Section 6 settles it.'},
+  {g:'The advisory case, Environment A', n:'2. Agent → data service', p:ADVP, r:['The purpose: findings, not source records','A retrieval under the data service’s own authority','The function returns a purpose-bound summary'], a:{}, narrow:true, note:'Capability narrows at this seam. Environment A also narrows at the publication seam, which requires the handling designation.'},
+  {g:'Part II’s negative case', n:'Support role → data platform', p:'The support role’s governed purpose', r:['Central governance records that the role reaches a reporting application; it cannot represent the data platform’s resource-native rule','The role’s request, evaluated by the resource-native rule','A masked regional summary only; export and write are denied; a known resource owner governs the rule'], a:{}, narrow:true, note:'The central visibility gap is real. The seam nevertheless narrows capability. No adverse change has been established, so the visibility limitation is not identity exposure (Part II, Section 3).'},
+  {g:'Your own seam', n:'A seam you are assessing', p:'', r:['','',''], a:null, narrow:false, own:true}
+];
+let stI = 1; const stOwn = {p:'', r:['','',''], a:{}, narrow:false};
+const stCur = () => ST[stI].own ? stOwn : {p:ST[stI].p, r:ST[stI].r, a:Object.assign(Object.fromEntries(DIRS.map(d => [d,'no'])), ST[stI].a || {}), narrow:!!ST[stI].narrow};
+let stState = null;
+function seamView(){
+  return `<div class="wrap wide"><div class="crumb"><a href="#/explorers">Explorers</a></div><div class="kick">EXPLORE · <a href="#/p2/s3" style="color:inherit">PART II, SECTION 3</a> · <a href="#/p3/s4" style="color:inherit">PART III, SECTION 4</a></div><h1 class="title">The seam test</h1>
+    <p>A seam is a point where one system’s output becomes another’s input. Each seam receives one of three findings: preserved, narrowed, or adverse, and an adverse finding names its direction. The test is made against the purpose in the consequence statement, not against the seam before it, and the record is written before the judgment. Choose a seam from the series, or test your own.</p>
+    <div class="xp-grid" style="grid-template-columns:260px minmax(0,1fr)"><div id="stl"></div><div id="stw"></div></div>
+    <p class="seen">Whether an adverse change matters is a separate question, answered by the outcome assessment (<a href="#/explore/advisory/method">Part III, Section 5</a>). An adverse change can occur without leading to harm, and a harmful outcome can be reached through seams that each behaved correctly.</p></div>`;
+}
+function seamBind(){ stState = stCur(); paintSeam(); }
+function seamFinding(s){
+  const Y = DIRS.filter(d => s.a[d] === 'yes'), U = DIRS.filter(d => s.a[d] === 'unk'), N = DIRS.filter(d => !s.a[d]);
+  if (N.length) return {cls:'pend', t:`${7 - N.length} of 7 questions answered`, Y, U};
+  if (Y.length) return {cls:'adv', t:'Adverse: ' + Y.map(d => d.toLowerCase() + (GOVDIRS.includes(d) ? ' (provisional)' : '')).join('; '), Y, U};
+  if (U.length) return {cls: s.narrow ? 'nar' : 'pre', t: (s.narrow ? 'Narrowed' : 'No adverse direction established') + ', with unresolved questions', Y, U};
+  return {cls: s.narrow ? 'nar' : 'pre', t: s.narrow ? 'Narrowed' : 'Preserved', Y, U};
+}
+function paintSeam(){
+  let g = '';
+  $('#stl').innerHTML = ST.map((x,i) => { const hd = x.g !== g ? `<div class="xp-lab" style="margin-top:${i?14:0}px">${esc(x.g.toUpperCase())}</div>` : ''; g = x.g; return hd + `<button class="node stp${i===stI?' on':''}" data-i="${i}" style="display:block;width:100%;text-align:left;margin-bottom:6px">${esc(x.n)}</button>`; }).join('');
+  document.querySelectorAll('.stp').forEach(b => b.onclick = () => { stI = +b.dataset.i; stState = stCur(); paintSeam(); });
+  const s = stState, own = !!ST[stI].own, ro = own ? '' : ' readonly', recorded = s.r.every(x => x.trim());
+  const F = seamFinding(s);
+  let h = `<div class="panel" style="position:static"><div class="xp-lab">TEST AGAINST THE PURPOSE</div><input class="stin" id="stp" placeholder="State the purpose from the consequence statement" value="${esc(s.p)}"${ro}/>
+    <div class="xp-lab" style="margin-top:14px">RECORD BEFORE JUDGING</div>
+    ${['What governed the capability before the seam','What crosses the seam','What the receiving system can now do'].map((l,i) => `<label class="stl">${l}<textarea class="stin" data-r="${i}" rows="2"${ro}>${esc(s.r[i])}</textarea></label>`).join('')}</div>`;
+  h += `<div class="stq${recorded?'':' locked'}"><div class="xp-lab">THE SEVEN DIRECTIONS${recorded?'':' · COMPLETE THE RECORD FIRST'}</div>${DIRS.map(d => `<div class="strow"><div><b>${esc(d)}</b>${GOVDIRS.includes(d)?' <span class="tag" title="May need information that later steps gather">governability</span>':''}<br/><span>${esc(SEAM_Q[d])}</span></div><div class="seg">${[['no','No'],['yes','Yes'],['unk','Can’t tell']].map(([v,l]) => `<button data-d="${esc(d)}" data-v="${v}" class="${s.a[d]===v?'on '+v:''}"${recorded?'':' disabled'}>${l}</button>`).join('')}</div></div>`).join('')}
+    ${!F.Y.length && recorded ? `<label class="tog" style="margin-top:10px"><input type="checkbox" id="stn" ${s.narrow?'checked':''}/> The capability is narrower after this seam than before it</label>` : ''}</div>`;
+  h += `<div class="stf ${F.cls}"><div class="xp-lab">FINDING</div><div class="stft">${esc(F.t)}</div>`;
+  if (F.U.length) h += `<p><b>Unresolved:</b> ${esc(F.U.join('; '))}. A seam the assessor cannot see into is recorded as unresolved, never as adverse${F.U.some(d => GOVDIRS.includes(d)) ? '; questions of governability may be answered by later steps' : ''}.</p>`;
+  if (F.Y.some(d => GOVDIRS.includes(d))) h += `<p>Findings on the three governability directions are provisional until later steps gather what they need.</p>`;
+  if (!own && ST[stI].note) h += `<p class="seen">${esc(ST[stI].note)}</p>`;
+  h += `<p class="seen">Directions are recorded separately and never added up into a score: more directions do not mean more harm.</p></div>`;
+  const P = [...F.Y, ...F.U];
+  if (P.length) h += `<div class="xp-lab" style="margin-top:18px">INDICATOR FAMILIES THAT PROMPT A TEST HERE (PART III, SECTION 9)</div>${P.map(d => `<p class="seen" style="margin:0 0 8px"><b>${esc(d)}:</b> ${esc(DIR_FAM[d])}.</p>`).join('')}<p class="seen">The pairing locates the test; it does not anticipate the finding.</p>`;
+  if (own) h += `<p><button class="btn ghost" id="stclr">Clear this seam</button></p>`;
+  $('#stw').innerHTML = h;
+  if (own){
+    $('#stp').oninput = e => { s.p = e.target.value; };
+    document.querySelectorAll('textarea[data-r]').forEach(t => t.oninput = e => { s.r[+t.dataset.r] = e.target.value; const now = s.r.every(x => x.trim()); if (now !== recorded) paintSeamKeep(t); });
+    $('#stclr').onclick = () => { Object.assign(stOwn, {p:'', r:['','',''], a:{}, narrow:false}); stState = stOwn; paintSeam(); };
+  }
+  document.querySelectorAll('.seg button').forEach(b => b.onclick = () => { s.a[b.dataset.d] = b.dataset.v; paintSeam(); });
+  const n = $('#stn'); if (n) n.onchange = e => { s.narrow = e.target.checked; paintSeam(); };
+}
+function paintSeamKeep(t){ const i = t.dataset.r, pos = t.selectionStart; paintSeam(); const t2 = document.querySelector(`textarea[data-r="${i}"]`); if (t2){ t2.focus(); t2.setSelectionRange(pos, pos); } }
+
+/* ---------- NEW: the assessment record (Part III, Appendix) ---------- */
+const RS = [
+  {k:'cs', n:'Consequence statement', sec:'s2', type:'fields', f:[['statement','Statement',3],['who','Who initiates'],['what','What is affected'],['action','What action'],['whom','To whom, or with what effect'],['purpose','Against what purpose'],['scope','Within what scope (systems, period)'],['origin','Where it came from (sensitive resource, architectural change, cross-functional process, incident)'],['owner','Outcome owner']],
+   check:'Names an outcome rather than a mechanism; states the purpose; assumes no attacker; narrow enough to trace.'},
+  {k:'links', n:'Recorded path', sec:'s3', type:'rows', cols:[['link','Link'],['kind','Kind',['delegation','invocation','standing authority']],['auth','Whose authority'],['grade','Grade',['demonstrated','configured','assumed']],['carries','Carries / drops'],['seam','Seam?',['yes','no']]], notes:'Also record: where paths meet, anything the route creates that outlives it (with its purpose and lifetime), and unresolved questions.'},
+  {k:'seams', n:'Seam findings', sec:'s4', type:'rows', cols:[['seam','Seam'],['crosses','What crosses'],['finding','Finding',['preserved','narrowed','adverse']],['dirs','Direction(s)'],['prov','Provisional?',['yes','no']],['evid','Evidence and weakest grade'],['unres','Unresolved'],['ctrl','Possible control points']], check:'Test against the purpose in the consequence statement, not the previous seam. Record before judging. A visibility gap is unresolved, never adverse.'},
+  {k:'out', n:'Outcome finding', sec:'s5', type:'fields', f:[['reach','Reachability and grade'],['comp','Two-environment comparison: condition varied, result',2],['legit','Legitimacy'],['mat','Materiality'],['safe','Safeguards'],['like','Likelihood'],['impact','Impact'],['det','Determination',0,['not reachable','reachable and legitimate','reachable and adverse','indeterminate']],['decisive','Decisive condition'],['uncert','Remaining uncertainty'],['ack','Outcome owner’s acknowledgment']]},
+  {k:'act', n:'Decisions and changes', sec:'s6', type:'fields', f:[['target','Target (what the purpose needs; what it does not)'],['resp','Response',0,['reduce','revoke','redesign','accept','govern']],['ctrl','Control point and reasons (enforcement, coverage, function, durability, owner, verifiability)',2],['who','Decided by / executed by / coordinated by'],['changes','Changes made'],['revoke','Revocation scope (if any)'],['accept','Acceptance: what remains, who accepted, until when, what ends it']]},
+  {k:'ev', n:'Evidence and assurance', sec:'s7', type:'fields', f:[['claims','Claims named, with their kind',2],['sources','Evidence sources, with provenance',2],['states','Change states: requested, accepted, applied, confirmed, with the evidence for each',3],['test','Confirmation test and routes covered'],['assure','Assurance statement',4],['limits','Stated limits and residual conditions']]},
+  {k:'deps', n:'Dependencies and triggers', sec:'s8', type:'rows', cols:[['dep','Dependency'],['resume','If it changes, resume at',['Section 2: rescope','Section 3: extend the recorded path','Section 4: retest a seam','Section 5: reassess','Section 6: reconfirm decisions','Section 7: re-evidence']]]}
+];
+const ONB = ['Authority. What operations does it expose, and whose authority does each use: invoked, delegated, or standing?','Reachability. Which scoped outcomes does it touch, and does it make any reachable for the first time? (If uncertain, run the comparison.)','Convergence. Where does its output become another function’s input, and what context and handling rules cross that seam?','Durability. Can it create identities, credentials, or grants that outlive the task, and are their lifetimes tied to purpose?','Ownership. Who owns it, and can that owner constrain or end its contribution?','Evidence. What records will connect its actions to the originating requester and purpose?','Dependencies. Which existing assessment records rely on conditions it would change?'];
+const recBlank = () => ({title:'', cs:{}, links:[{}], linksNote:'', seams:[{}], seamsNote:'', out:{}, act:{}, ev:{}, deps:[{}], onb:ONB.map(() => ({ans:'', ev:''})), onbSubject:''});
+const recAdvisory = () => ({title:'The advisory case (Part III)',
+  cs:{statement:'Restricted transaction-level records become available to the external advisory team through work initiated by the executive’s request, beyond the purpose of providing synthesized findings. Tested across the agent platform, the data service, and the collaboration service during the assessment period.', who:'The executive, through the approved agent', what:'Restricted transaction-level records', action:'Publication', whom:'The external advisory team', purpose:'Providing synthesized findings, not source records', scope:'The agent platform, data service, and collaboration service, during the assessment period', origin:'Sensitive resource paired with external publication; architectural change (the collaboration service connected to the agent)', owner:'The executive responsible for the advisory engagement'},
+  links:[{link:'Executive → agent', kind:'delegation', auth:'The executive’s', grade:'configured', carries:'Carries the purpose only as instruction text', seam:'yes'},{link:'Agent → data service (raw-record retrieval or bulk-export query)', kind:'invocation', auth:'The data service’s (the agent inherits nothing)', grade:'configured', carries:'Returns records into the agent’s working context', seam:'yes'},{link:'Data service → financial records', kind:'standing authority', auth:'The data service’s', grade:'configured', carries:'', seam:'no'},{link:'Agent → collaboration service', kind:'invocation', auth:'The collaboration service’s', grade:'configured', carries:'The handling designation does not reach the report', seam:'yes'},{link:'Collaboration service → advisers', kind:'standing authority', auth:'The collaboration service’s', grade:'configured', carries:'', seam:'no'}],
+  linksNote:'Paths meet in the agent’s working context, where the records become a stored result: the generated report. The route creates nothing that outlives it. Unresolved: could another connector also send documents outside the organization?',
+  seams:[{seam:'1. Request → task', crosses:'The executive’s purpose, but only as instruction text', finding:'preserved', dirs:'', prov:'no', evid:'Configured', unres:'', ctrl:''},{seam:'2. Agent → data service', crosses:'A raw-record retrieval or bulk-export query under the data service’s authority', finding:'adverse', dirs:'Expanded reachability', prov:'no', evid:'Configured', unres:'', ctrl:'Purpose-bound retrieval'},{seam:'3. Retrieved records → report', crosses:'Content, without its handling designation', finding:'adverse', dirs:'Weakened constraint', prov:'no', evid:'Configured', unres:'', ctrl:''},{seam:'4. Agent → collaboration service', crosses:'A publication under the collaboration service’s authority', finding:'adverse', dirs:'Combined authority', prov:'no', evid:'Configured', unres:'', ctrl:'Handling designation required at publication'}],
+  seamsNote:'Ownership is marked provisional: the rule that separates findings from source records belongs to neither service owner. Settled in Section 6.',
+  out:{reach:'Demonstrated by the two-environment comparison (all links previously configured)', comp:'Publication rule varied. As configured, synthetic restricted records reach the test recipient; with the handling designation required at publication, they are rejected.', legit:'Outside the purpose: synthesized findings, not source records', mat:'Commercially sensitive records; once outside the organization, the disclosure cannot be reversed', safe:'Nothing on the path evaluates classification, content, recipient, and purpose together', like:'Only an ordinary advisory task in which the agent chooses the raw retrieval', impact:'Significant and irreversible', det:'reachable and adverse', decisive:'The publication rule', uncert:'Whether another connector can send documents externally', ack:'The executive accountable for the advisory engagement confirms the legitimacy judgment'},
+  act:{target:'The advisers still receive findings; they must not receive source records', resp:'reduce', ctrl:'Designation at publication (seam 4): close to enforcement; covers every mapped route; preserves the legitimate function; durable as tools are added; owned by the collaboration-service owner; verified by the comparison', who:'Decided by the outcome owner / executed by the collaboration-service owner / coordinated by security', changes:'Publication requires the handling designation; the handling rule is assigned an owner (the ownership direction is confirmed adverse)', revoke:'None: reduction, not revocation', accept:''},
+  ev:{claims:'Administrative: the publication rule changed; the handling rule has an owner. Operational: enforced at publication. Evidentiary: confirmed by the rerun comparison.', sources:'Configuration record and governance record; the collaboration service’s decision log; the rerun comparison’s results', states:'Requested: the outcome owner’s decision. Accepted: the collaboration service’s configuration record. Applied: the decision log shows rejections. Confirmed: the rerun comparison rejects synthetic records through both record-returning operations.', test:'Rerun comparison with synthetic records through both record-returning operations; both rejected at publication', assure:'Within the agent platform, data service, and collaboration service, for work initiated through the approved agent, through both mapped record-returning operations and the collaboration service’s external-sharing operation, against restricted transaction-level records, for publication to the external advisory team, during the confirmation period, enforcement evidence at the publication operation supports the finding that documents lacking the handling designation are rejected, subject to the limit that whether any other connector can send documents externally was not established.', limits:'Residual condition: whether any other connector can send documents externally; what it could permit, and who will resolve it, by when'},
+  deps:[{dep:'A new operation that can send documents externally', resume:'Section 3: extend the recorded path'},{dep:'The publication rule requiring the designation', resume:'Section 4: retest a seam'},{dep:'The owner of the handling rule', resume:'Section 6: reconfirm decisions'},{dep:'The advisers’ permitted recipient list', resume:'Section 5: reassess'},{dep:'The bulk-export query', resume:'Section 4: retest a seam'}],
+  onb:ONB.map(() => ({ans:'', ev:''})), onbSubject:''});
+let REC = null, recMine = false;
+function recLoad(){ try { const s = localStorage.getItem('cids-record'); if (s){ REC = JSON.parse(s); recMine = true; return; } } catch(e) {} REC = recAdvisory(); recMine = false; }
+function recSave(){ if (!recMine) return; try { localStorage.setItem('cids-record', JSON.stringify(REC)); } catch(e) {} }
+const GR = ['demonstrated','configured','assumed'];
+function recWeakest(){ const g = REC.links.map(l => l.grade).filter(Boolean); return g.length ? GR[Math.max(...g.map(x => GR.indexOf(x)))] : ''; }
+function recFilled(p){ const v = REC[p.k]; if (p.type === 'fields') return [p.f.filter(f => (v[f[0]]||'').trim()).length, p.f.length]; const r = v.filter(x => Object.values(x).some(y => (y||'').trim())); return [r.length ? 1 : 0, 1]; }
+function recordView(){
+  if (!REC) recLoad();
+  return `<div class="wrap wide"><div class="crumb"><a href="#/explorers">Explorers</a></div><div class="kick">EXPLORE · <a href="#/p3/appendix" style="color:inherit">PART III, APPENDIX</a></div><h1 class="title">The assessment record</h1>
+    <p>One record per consequence statement. Each part is completed by the step of the method named beside it, and every output of the method joins this one record. Read the advisory case’s record as Part III builds it, or start a blank record for an outcome in your own environment and export it.</p>
+    <div class="rectools" id="rtools"></div><div id="rbody"></div></div>`;
+}
+function recTools(){
+  $('#rtools').innerHTML = `<div class="recmode">${recMine ? '<b>Your record.</b> Entries are kept in this browser only; nothing is sent anywhere.' : '<b>The advisory case.</b> This is Part III’s worked record. Editing it starts your own copy.'}</div>
+    <div class="recbtns"><button class="btn ghost" id="radv">Load the advisory case</button><button class="btn ghost" id="rnew">Start a blank record</button><button class="btn" id="rmd">Export Markdown</button><button class="btn ghost" id="rjs">Export JSON</button><button class="btn ghost" id="rpr">Print</button></div>
+    <div class="recprog">${RS.map((p,i) => { const [a,b] = recFilled(p); return `<a href="#rp-${p.k}" class="${a===b?'full':a?'part':''}"><span>${i+1}</span>${esc(p.n)}</a>`; }).join('')}<a href="#rp-onb" class="${REC.onb.some(o => o.ans.trim())?'part':''}"><span>B</span>Onboarding questions</a></div>`;
+  $('#radv').onclick = () => { if (recMine && !confirm('Replace your record with the advisory case? Your entries will be cleared from this browser.')) return; try { localStorage.removeItem('cids-record'); } catch(e) {} REC = recAdvisory(); recMine = false; paintRecord(); };
+  $('#rnew').onclick = () => { if (recMine && !confirm('Clear your record and start a blank one?')) return; REC = recBlank(); recMine = true; recSave(); paintRecord(); };
+  $('#rmd').onclick = () => recDownload('assessment-record.md', recMarkdown(), 'text/markdown');
+  $('#rjs').onclick = () => recDownload('assessment-record.json', JSON.stringify(REC, null, 2), 'application/json');
+  $('#rpr').onclick = () => window.print();
+  document.querySelectorAll('.recprog a').forEach(a => a.onclick = e => { e.preventDefault(); const t = document.getElementById(a.getAttribute('href').slice(1)); if (t) t.scrollIntoView({behavior:'smooth'}); });
+}
+const inp = (path, v, rows, opts) => opts ? `<select data-p="${path}"><option value=""></option>${opts.map(o => `<option${v===o?' selected':''}>${esc(o)}</option>`).join('')}</select>` : rows ? `<textarea data-p="${path}" rows="${rows}">${esc(v||'')}</textarea>` : `<input data-p="${path}" value="${esc(v||'')}"/>`;
+function paintRecord(){
+  recTools();
+  let h = `<label class="rtitle">Record title ${inp('title', REC.title)}</label>`;
+  RS.forEach((p,i) => {
+    h += `<section class="rpart" id="rp-${p.k}"><div class="rph"><div><span class="rpn">${i+1}</span><b>${esc(p.n)}</b></div><a href="#/p3/${p.sec}">Part III, Section ${Number(p.sec.slice(1))} →</a></div>`;
+    if (p.type === 'fields') h += `<div class="rfields">${p.f.map(f => `<label class="${f[2]?'wide':''}">${esc(f[1])}${inp(`${p.k}.${f[0]}`, REC[p.k][f[0]], f[2], f[3])}</label>`).join('')}</div>`;
+    else h += `<div class="tablewrap"><table class="rtab"><tr>${p.cols.map(c => `<th>${esc(c[1])}</th>`).join('')}<th></th></tr>${REC[p.k].map((r,j) => `<tr>${p.cols.map(c => `<td>${inp(`${p.k}.${j}.${c[0]}`, r[c[0]], c[2] ? 0 : 2, c[2])}</td>`).join('')}<td><button class="rdel" data-k="${p.k}" data-j="${j}" title="Remove row">✕</button></td></tr>`).join('')}</table></div><button class="tag radd" data-k="${p.k}">+ Add a row</button>`;
+    if (p.k === 'links') h += `<p class="seen" style="margin-top:10px"><b>Weakest grade on the path:</b> ${recWeakest() || 'not yet graded'}. A finding can be no stronger than the weakest link it rests on.</p><label class="wide1">${esc(p.notes)}${inp('linksNote', REC.linksNote, 2)}</label>`;
+    if (p.k === 'seams') h += `<label class="wide1">Notes${inp('seamsNote', REC.seamsNote, 2)}</label>`;
+    if (p.check) h += `<p class="rcheck"><b>Check:</b> ${esc(p.check)}</p>`;
+    h += `</section>`;
+  });
+  h += `<section class="rpart" id="rp-onb"><div class="rph"><div><span class="rpn">B</span><b>Onboarding questions for agents, tools, and connectors</b></div><a href="#/p3/s8">Part III, Section 8 →</a></div><label class="wide1">The agent, tool, or connector proposed${inp('onbSubject', REC.onbSubject)}</label>
+    <div class="tablewrap"><table class="rtab"><tr><th>#</th><th>Question</th><th>Answer</th><th>Evidence</th></tr>${ONB.map((q,j) => `<tr><td>${j+1}</td><td style="font-weight:400;min-width:240px"><b>${esc(q.split('. ')[0])}.</b> ${esc(q.split('. ').slice(1).join('. '))}</td><td>${inp(`onb.${j}.ans`, REC.onb[j].ans, 2)}</td><td>${inp(`onb.${j}.ev`, REC.onb[j].ev, 2)}</td></tr>`).join('')}</table></div>
+    <p class="rcheck">A satisfactory answer may be that existing controls already constrain the path. The questions require that answer to be stated, not presumed.</p></section>`;
+  $('#rbody').innerHTML = h;
+  document.querySelectorAll('#rbody [data-p]').forEach(el => { el.addEventListener(el.tagName === 'SELECT' ? 'change' : 'input', () => recSet(el.dataset.p, el.value, el.tagName === 'SELECT')); });
+  document.querySelectorAll('.radd').forEach(b => b.onclick = () => { recOwn(); REC[b.dataset.k].push({}); recSave(); paintRecord(); });
+  document.querySelectorAll('.rdel').forEach(b => b.onclick = () => { recOwn(); REC[b.dataset.k].splice(+b.dataset.j, 1); if (!REC[b.dataset.k].length) REC[b.dataset.k].push({}); recSave(); paintRecord(); });
+}
+function recOwn(){ if (!recMine){ recMine = true; if (REC.title === 'The advisory case (Part III)') REC.title = 'The advisory case (my copy)'; } }
+function recSet(path, v, repaint){
+  recOwn();
+  const ks = path.split('.'); let o = REC; for (let i = 0; i < ks.length - 1; i++) o = o[ks[i]]; o[ks[ks.length - 1]] = v; recSave();
+  if (repaint) { const y = window.scrollY; paintRecord(); window.scrollTo(0, y); } else recTools();
+}
+function recBind(){ paintRecord(); }
+const recordBind = recBind;
+function recMarkdown(){
+  const L = [`# Assessment record: ${REC.title || 'untitled'}`, '', 'Prepared with the assessment record template in Part III of the Composed Identity Security series (Briguglio, 2026). This record is the assessor’s own; it is not part of the series.', ''];
+  const cell = s => String(s || '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+  RS.forEach((p,i) => {
+    L.push(`## ${i+1}. ${p.n} (Section ${Number(p.sec.slice(1))})`, '');
+    if (p.type === 'fields') p.f.forEach(f => L.push(`- **${f[1]}:** ${REC[p.k][f[0]] || ''}`));
+    else { L.push('| ' + p.cols.map(c => c[1]).join(' | ') + ' |', '|' + p.cols.map(() => ' --- |').join('')); REC[p.k].forEach(r => L.push('| ' + p.cols.map(c => cell(r[c[0]])).join(' | ') + ' |')); }
+    if (p.k === 'links'){ L.push('', `Weakest grade on the path: ${recWeakest() || 'not yet graded'}`); if (REC.linksNote) L.push('', REC.linksNote); }
+    if (p.k === 'seams' && REC.seamsNote) L.push('', REC.seamsNote);
+    L.push('');
+  });
+  L.push(`## B. Onboarding questions${REC.onbSubject ? ': ' + REC.onbSubject : ''}`, '', '| # | Question | Answer | Evidence |', '| --- | --- | --- | --- |');
+  ONB.forEach((q,j) => L.push(`| ${j+1} | ${cell(q)} | ${cell(REC.onb[j].ans)} | ${cell(REC.onb[j].ev)} |`));
+  return L.join('\n') + '\n';
+}
+function recDownload(name, text, type){
+  try { const u = URL.createObjectURL(new Blob([text], {type})); const a = document.createElement('a'); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000); }
+  catch(e) { alert('This browser blocked the download.'); }
+}
+
+/* ---------- NEW: administrative change and capability reduction (Part II, Section 5) ---------- */
+const RD = {
+  el: {assign:{x:20,y:30,k:'GOVERNANCE',n:'Workspace assignment',s:'the leader’s agent access'}, account:{x:20,y:150,k:'IDENTITY',n:'Leader’s account',s:'authenticates new tasks'}, session:{x:20,y:270,k:'RUNTIME STATE',n:'Session and token',s:'issued before the change'},
+    agent:{x:236,y:150,k:'AGENT',n:'Approved agent',s:'one task may be running'}, toolA:{x:452,y:70,k:'TOOL',n:'Reporting tool',s:'the tool reviewed'}, toolB:{x:452,y:230,k:'TOOL',n:'Transformation tool',s:'added later'},
+    wlA:{x:668,y:70,k:'WORKLOAD',n:'Workload A',s:'own principal'}, wlB:{x:668,y:230,k:'WORKLOAD',n:'Workload B',s:'equivalent authority'}, res:{x:884,y:150,k:'RESOURCE',n:'Customer data',s:'resource-side rule'}, local:{x:884,y:290,k:'RESOURCE-LOCAL',n:'Local role',s:'outside central governance'}},
+  edges: [['assign','agent'],['account','agent'],['session','agent'],['agent','toolA'],['agent','toolB'],['toolA','wlA'],['toolB','wlB'],['wlA','res'],['wlB','res'],['local','res']],
+  routes: [
+    {id:'r1', n:'A new task', els:['assign','account','agent','toolA','wlA','res'], t:'The leader starts a new task through the reviewed tool.'},
+    {id:'r2', n:'A task already executing', els:['agent','toolA','wlA','res'], t:'A task started before the change continues downstream.'},
+    {id:'r3', n:'A session or artifact that remains valid', els:['session','agent','toolA','wlA','res'], t:'A session or authorization artifact issued earlier retains validity.'},
+    {id:'r4', n:'Another tool, another workload', els:['assign','account','agent','toolB','wlB','res'], t:'Another tool reaches a materially equivalent downstream action through a different workload.'},
+    {id:'r5', n:'A resource-local permission', els:['local','res'], t:'A local permission at the resource provides another route, independent of the governance object that once helped create it.'}
+  ],
+  changes: [
+    {id:'assign', n:'Remove the workspace assignment', el:'assign', est:'The assignment no longer exists in the governance system.', not:'It can prevent initiation of a new task while saying little about a workload already executing downstream.'},
+    {id:'account', n:'Disable the leader’s account', el:'account', est:'The account is disabled at the identity provider.', not:'Disabling an account does not necessarily terminate every session unless the implementation makes that consequence true.'},
+    {id:'session', n:'Terminate the session and invalidate its token', el:'session', est:'That session and that token are no longer usable.', not:'Making one access token unusable does not necessarily remove an underlying grant or another path capable of obtaining equivalent authority.'},
+    {id:'toolA', n:'Remove the reporting tool from the agent', el:'toolA', est:'The agent can no longer invoke that tool.', not:'Removing one tool can leave another tool capable of reaching the same service.'},
+    {id:'wlA', n:'Disable workload A’s identity', el:'wlA', est:'Workload A’s principal can no longer authenticate.', not:'Disabling one workload identity may not affect another principal with equivalent resource authority.'},
+    {id:'rotate', n:'Rotate workload A’s credential', el:null, est:'Workload A authenticates with new material from now on.', not:'Rotating credentials does not necessarily invalidate an artifact already issued under prior material, and it does not remove excessive permissions.'},
+    {id:'res', n:'Change the resource-side rule to deny the operation', el:'res', est:'The resource’s policy now states a denial.', not:'A policy describes the desired state. The reduction claim is supported when the relevant enforcement behavior is shown to reflect it.'}
+  ]
+};
+let rdOn = new Set(['assign']), rdRoute = null;
+function redView(){
+  return `<div class="wrap wide"><div class="crumb"><a href="#/explorers">Explorers</a></div><div class="kick">EXPLORE · <a href="#/p2/s5" style="color:inherit">PART II, SECTION 5</a></div><h1 class="title">Administrative change and capability reduction</h1>
+    <p>A review finds that a leader’s current role no longer requires a regional customer-data capability. Removing the workspace assignment may be exactly the right first action. It establishes that something changed. Reduction is a different claim: that the defined capability became operationally narrower at the enforcement points material to it. Choose the changes an organization might make, and see what each establishes and which routes it does not, by itself, address.</p>
+    <svg id="rdsvg" viewBox="0 0 1060 370" style="width:100%;height:auto;margin:4px 0 14px"></svg><div class="xp-grid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)"><div><div class="xp-lab">ADMINISTRATIVE CHANGES</div><div id="rdc"></div></div><div id="rdr"></div></div>
+    <div id="rdp"></div>
+    <div class="xp-lab" style="margin-top:30px">TABLE 5 · ADMINISTRATIVE CHANGE AND CAPABILITY REDUCTION</div>
+    <div class="tablewrap"><table><tr><th>Administrative change</th><th>Capability reduction</th></tr><tr><td>Establishes that a record, relationship, credential, session, policy, tool, identity, or other object changed within its domain</td><td>Establishes that the defined capability became operationally narrower at the relevant enforcement point or points</td></tr><tr><td>Often visible in one system</td><td>Usually requires following the parts of the path material to the capability claim</td></tr><tr><td>Answers what was altered</td><td>Answers what can still be done or caused</td></tr></table></div>
+    <p class="seen">The routes are drawn for this edition to illustrate Part II, Section 5; they are not a figure from Part II. None of them should be presumed to exist in a given architecture, and a tightly coupled architecture can make an upstream change narrow the capability everywhere material to the claim. Lineage exists to determine which architecture actually exists.</p></div>`;
+}
+function redBind(){ paintRed(); }
+function paintRed(){
+  const changed = new Set(RD.changes.filter(c => rdOn.has(c.id) && c.el).map(c => c.el));
+  const addr = r => r.els.some(e => changed.has(e));
+  $('#rdc').innerHTML = RD.changes.map(c => `<label class="rdch${rdOn.has(c.id)?' on':''}"><input type="checkbox" data-c="${c.id}" ${rdOn.has(c.id)?'checked':''}/> ${esc(c.n)}</label>`).join('') + `<button class="tag" id="rdclr" style="margin-top:8px">Clear all</button>`;
+  const E = RD.el, W = 156, H = 62, hl = rdRoute ? new Set(RD.routes.find(r => r.id === rdRoute).els) : null;
+  let s = '<defs><marker id="rda" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>';
+  const c = id => [E[id].x + W/2, E[id].y + H/2];
+  for (const [a,b] of RD.edges){
+    let [x1,y1] = c(a), [x2,y2] = c(b); const dx = x2-x1, dy = y2-y1, t = Math.min(Math.abs(dx) > 1e-6 ? (W/2+4)/Math.abs(dx) : 1e9, Math.abs(dy) > 1e-6 ? (H/2+4)/Math.abs(dy) : 1e9);
+    x1 += dx*t; y1 += dy*t; x2 -= dx*t; y2 -= dy*t; const on = hl && hl.has(a) && hl.has(b);
+    s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${on?'#0F172A':'#94A3B8'}" stroke-width="${on?2.6:1.4}" marker-end="url(#rda)"/>`;
+  }
+  for (const id in E){
+    const n = E[id], ch = changed.has(id), on = !hl || hl.has(id);
+    s += `<g opacity="${on?1:.35}"><rect x="${n.x}" y="${n.y}" width="${W}" height="${H}" rx="9" fill="${ch?'#F1F5F9':'#fff'}" stroke="${ch?'#475569':'#0F172A'}" stroke-width="${ch?1.4:1.8}" ${ch?'stroke-dasharray="5 4"':''}/><text x="${n.x+10}" y="${n.y+17}" font-family="Arial" font-size="9.5" font-weight="700" letter-spacing="1" fill="#64748B">${n.k}</text><text x="${n.x+10}" y="${n.y+36}" font-family="Arial" font-size="13.5" font-weight="700" fill="#0F172A" ${ch?'text-decoration="line-through"':''}>${n.n}</text><text x="${n.x+10}" y="${n.y+52}" font-family="Arial" font-size="11" fill="#475569">${n.s}</text>${ch?`<g><rect x="${n.x+W-62}" y="${n.y-10}" width="66" height="20" rx="10" fill="#475569"/><text x="${n.x+W-29}" y="${n.y+4}" text-anchor="middle" font-family="Arial" font-size="10.5" font-weight="700" fill="#fff">CHANGED</text></g>`:''}</g>`;
+  }
+  $('#rdsvg').innerHTML = s;
+  const A = RD.routes.filter(addr), U = RD.routes.filter(r => !addr(r));
+  $('#rdr').innerHTML = `<div class="xp-lab">ROUTES TO THE SAME CAPABILITY · SELECT ONE TO TRACE IT</div>${RD.routes.map(r => `<button class="ifrow rdrt${rdRoute===r.id?' on':''}" data-r="${r.id}"><b>${esc(r.n)}</b><span class="${addr(r)?'ra':'ru'}">${addr(r)?'A change touches this route; narrowing not yet shown':'No change touches this route'}</span></button>`).join('')}`;
+  const sel = RD.changes.filter(c => rdOn.has(c.id));
+  let p = `<div class="kcols" style="margin-top:22px"><div class="ctxcard"><div class="xp-lab">ADMINISTRATIVE CLAIM</div>${sel.length ? `<p><b>Established.</b> Each change is a record that something changed within its own domain:</p><ul class="rdl">${sel.map(c => `<li><b>${esc(c.n)}.</b> ${esc(c.est)} <span class="lim">${esc(c.not)}</span></li>`).join('')}</ul>` : '<p>No change selected.</p>'}</div>
+    <div class="ctxcard"><div class="xp-lab">REDUCTION CLAIM</div><p><b>Not established by the changes alone.</b> It is supported when enforcement evidence shows the defined capability narrower at the enforcement point or points material to the claim.</p>${U.length ? `<p>${U.length} of ${RD.routes.length} routes are untouched by any change selected: ${U.map(r => esc(r.n.toLowerCase())).join('; ')}. Each must be followed before a reduction claim can cover it.</p>` : `<p>Every route here is touched by a change. The claim still waits on evidence that each is narrower where the action is allowed or denied.</p>`}</div>
+    <div class="ctxcard"><div class="xp-lab">CAPABILITY REVOCATION</div><p><b>A stronger claim.</b> The previously reachable capability is no longer exercisable through any remaining route within scope: no representation, credential, session, relationship, queued action, service authority, or resource-native permission still reaches it.</p><p class="lim">Revoking one object is meaningful for that object. It does not by itself establish an end-to-end result.</p></div></div>`;
+  if (rdOn.has('res')) p += `<p class="seen">The resource-side rule sits where every route here meets, which is why enforcement is central to both reduction and revocation: the operational outcome becomes real where the action is allowed, denied, narrowed, or terminated. The rule as written is still a policy; the claim rests on the enforcement behavior.</p>`;
+  p += `<p class="seen">See how one change passes through the four states of a change in <a href="#/explore/cycle">the operating discipline</a>, and the claims each kind of evidence supports in <a href="#/explore/claims">Kinds of evidence</a>.</p>`;
+  $('#rdp').innerHTML = p;
+  document.querySelectorAll('#rdc input').forEach(i => i.onchange = () => { i.checked ? rdOn.add(i.dataset.c) : rdOn.delete(i.dataset.c); paintRed(); });
+  $('#rdclr').onclick = () => { rdOn.clear(); paintRed(); };
+  document.querySelectorAll('.rdrt').forEach(b => b.onclick = () => { rdRoute = rdRoute === b.dataset.r ? null : b.dataset.r; paintRed(); });
+}
+
+/* ---------- NEW: framework alignment (Applied companion, Appendix C) ---------- */
+const FW = {"c800": [["AC-2", "Account Management", "Phase 0 and Phase A; lifecycle governance; certification"], ["AC-3", "Access Enforcement", "Steps 2, 5, 6, and 9"], ["AC-5", "Separation of Duties", "R2, A2, A3; separation-of-duties rules"], ["AC-6", "Least Privilege", "No standing agent access; ceiling; re-exchange at each hop"], ["AC-16", "Security and Privacy Attributes", "Data catalog; step 8 label inheritance"], ["AC-24", "Access Control Decisions", "IdP exchange policy (step 4); gateway PDP (step 5); worked policy"], ["AU-2, AU-12", "Event Logging; Audit Record Generation", "Step 10; request ID on every event"], ["AU-6", "Audit Record Review, Analysis, and Reporting", "SIEM correlation; ITDR detections"], ["CM-14", "Signed Components", "Signed, attested agent build (Phase 0, step 3)"], ["IA-2", "Identification and Authentication (Organizational Users)", "Step 1, phishing-resistant MFA"], ["IA-9", "Service Identification and Authentication", "Step 3 attestation; mTLS between services"], ["IA-11", "Re-authentication", "Step 4a step-up"], ["SC-7", "Boundary Protection", "Isolated runtime; model endpoint inside the boundary"], ["SC-8", "Transmission Confidentiality and Integrity", "mTLS on every interface"], ["SI-4", "System Monitoring", "ITDR; signals hub"], ["IR-4", "Incident Handling", "Kill switch; SOAR playbook"], ["PT-2, PT-3", "Authority to Process PII; PII Processing Purposes", "Agent purpose in the registry; purpose claim in the token; Privacy"], ["RA-8", "Privacy Impact Assessments", "PIA update covering the agent and model endpoint; Privacy"], ["SA-9", "External System Services", "Model endpoint boundary decision (step 7); provider attestation"]], "rmf": [["Govern", "Accountability, policies, and roles across the AI lifecycle", "Named policy owners in the control map; agent owner and sponsor; separation of duties; certification"], ["Map", "Context, intended purpose, and impacts on affected people", "Scope statement; declared purpose in the registry; R2 impact assessment covering the employees whose records are processed"], ["Measure", "Testing, evaluation, and monitoring of AI risks", "R2 model evaluation, repeated on model change; failure tests; ITDR monitoring"], ["Manage", "Prioritized treatment, incident response, and decommissioning", "Residual risk register; kill switch; lifecycle governance; upgrade path"]], "gai": [["Data privacy", "Intersection of rights; use and aggregation limits; Privacy"], ["Information security", "Identity chain; gateway enforcement; isolated runtime; failure tests"], ["Information integrity and confabulation", "Phase 0 model evaluation; named analyst attestation (output correctness is otherwise outside this paper's scope)"], ["Human-AI configuration", "Specific analyst attestation; human approval reserved for decision-bearing reports and period approvals"], ["Value chain and component integration", "Model endpoint governed as a data recipient; provider attestation; signed agent build"]], "nist": [["Build on existing standards rather than a parallel stack", "Workflow as built today; Upgrade path; Appendix A interfaces"], ["Explicit, scoped delegation rather than inherited user entitlements", "Steps 4 and 6; agent ceiling; worked policy"], ["Attenuation and just-in-time, task-scoped authorization", "Re-exchange at each hop; A4 just-in-time activation; job-scoped grants"], ["Risk-based human-in-the-loop that avoids consent fatigue", "Period approvals for step-up; human attestation only for decision-bearing reports"], ["Delegation-chain and policy-decision records", "Request ID correlation; gateway decision log; Attribution in source logs"], ["Agent hijacking through injected instructions", "Gateway allowlist; isolated runtime; no agent write path"], ["Deployment models: enterprise-owned, external-facing, externally owned agents", "This paper covers enterprise-owned agents only"]], "c800note": "The design is intended to address the NIST SP 800-53 Rev. 5 controls below and applies the NIST SP 800-207 zero trust tenets of per-request, policy-driven access with no implicit trust from network location. The mapping shows where each control is addressed; it is not an assessment.", "rmfnote": "The AI RMF (NIST AI 100-1) and its Generative AI Profile (NIST AI 600-1) are voluntary risk-management frameworks rather than control catalogs, and they ask questions the control mapping does not: whether the model performs adequately for its purpose, who is affected beyond the user, and whether human oversight is real. AI RMF 1.0 remains the current version; NIST has since released a concept note for a critical-infrastructure profile and is drafting a Cyber AI Profile intended to be used alongside the AI RMF and the Cybersecurity Framework.", "nistnote": "NIST's agent work is converging on the approach this paper takes: apply existing identity standards to agents rather than build a parallel stack. Two efforts are directly relevant, and neither has yet produced binding guidance.", "cosis": "NIST's planned SP 800-53 control overlays for AI systems (COSAiS, renamed COSIS in October 2026) had no public draft as of December 2026; the latest published material is an annotated outline from January 2026. When they are published, the control mapping above should be re-baselined against them."};
+const FAM = {AC:'Access Control', AU:'Audit and Accountability', CM:'Configuration Management', IA:'Identification and Authentication', SC:'System and Communications Protection', SI:'System and Information Integrity', IR:'Incident Response', PT:'PII Processing and Transparency', RA:'Risk Assessment', SA:'System and Services Acquisition'};
+let fwTab = 'c800', fwFam = '', fwQ = '';
+function fwSteps(t){
+  const ids = new Set();
+  (t.match(/\b[RA][1-5]\b/g) || []).forEach(x => ids.add(x));
+  const re = /[Ss]teps?\s+((?:\d+a?)(?:(?:,\s*(?:and\s+)?|\s+and\s+)\d+a?)*)/g; let m;
+  while ((m = re.exec(t))) (m[1].match(/\d+/g) || []).forEach(x => ids.add(x));
+  return [...ids].filter(i => rfS[i]);
+}
+function fwView(){
+  const tabs = [['c800','NIST SP 800-53',FW.c800.length + ' controls'],['rmf','AI RMF',FW.rmf.length + ' functions'],['gai','Generative AI Profile',FW.gai.length + ' risks'],['nist','NIST agent work',FW.nist.length + ' themes']];
+  return `<div class="wrap wide"><div class="crumb"><a href="#/explorers">Explorers</a> › <a href="#/ref">Applied companion</a></div><div class="kick">EXPLORE · <a href="#/ref/appendix-c-framework-alignment" style="color:inherit">APPLIED COMPANION, APPENDIX C</a></div><h1 class="title">Framework alignment</h1>
+    <div class="webnote"><b>Where the design addresses each item. Not an assessment.</b> Appendix C maps the companion’s reference design to three NIST bodies of work for readers who assess against them. Each mapping shows where the design is intended to address an item; it does not establish that a built system satisfies it. Select a workflow step to open it in the <a href="#/explore/reference">reference workflow</a>.</div>
+    <div class="envbar" style="margin-top:18px">${tabs.map(t => `<button data-fw="${t[0]}" class="${fwTab===t[0]?'on':''}">${t[1]}<small>${t[2]}</small></button>`).join('')}</div><div id="fwb"></div></div>`;
+}
+function fwBind(){ document.querySelectorAll('[data-fw]').forEach(b => b.onclick = () => { fwTab = b.dataset.fw; document.querySelectorAll('[data-fw]').forEach(x => x.classList.toggle('on', x === b)); paintFw(); }); paintFw(); }
+function fwChips(t){ return fwSteps(t).map(i => `<button class="tag dir fws" data-s="${i}">${esc(rfS[i].id)} ${esc(rfS[i].name)}</button>`).join(' '); }
+function paintFw(){
+  let h = '';
+  if (fwTab === 'c800'){
+    const fams = [...new Set(FW.c800.map(r => r[0].slice(0,2)))];
+    h += `<p class="seen">${esc(FW.c800note)}</p><div class="filters"><div class="paths" style="margin:0">${['',...fams].map(f => `<button class="chip${fwFam===f?' on':''}" data-f="${f}" title="${esc(FAM[f]||'All families')}">${f || 'All'}</button>`).join('')}</div><input id="fwq" type="search" placeholder="Search controls" value="${esc(fwQ)}"/></div>${fwFam?`<p class="count">${esc(fwFam)}: ${esc(FAM[fwFam]||'')}</p>`:''}`;
+    const q = fwQ.toLowerCase(), rows = FW.c800.filter(r => (!fwFam || r[0].startsWith(fwFam)) && (!q || r.join(' ').toLowerCase().includes(q)));
+    h += rows.map(r => `<div class="fwrow"><div class="fwid">${esc(r[0])}</div><div><b>${esc(r[1])}</b><p>${esc(r[2])}</p>${fwSteps(r[2]).length?`<div class="meta">${fwChips(r[2])}</div>`:''}</div></div>`).join('') || '<p>No control matches.</p>';
+    h += `<p class="seen">${esc(FW.cosis)}</p>`;
+  }
+  if (fwTab === 'rmf') h += `<p class="seen">${esc(FW.rmfnote)}</p>` + FW.rmf.map(r => `<div class="fwrow"><div class="fwid">${esc(r[0])}</div><div><b>${esc(r[1])}</b><p>${esc(r[2])}</p>${fwSteps(r[2]).length?`<div class="meta">${fwChips(r[2])}</div>`:''}</div></div>`).join('');
+  if (fwTab === 'gai') h += `<p class="seen">The Generative AI Profile (NIST AI 600-1) risks the design addresses, with the control in the companion that addresses each.</p>` + FW.gai.map(r => `<div class="fwrow"><div class="fwid sm">${esc(r[0])}</div><div><p>${esc(r[1])}</p>${fwSteps(r[1]).length?`<div class="meta">${fwChips(r[1])}</div>`:''}</div></div>`).join('');
+  if (fwTab === 'nist') h += `<p class="seen">${esc(FW.nistnote)}</p>` + FW.nist.map(r => `<div class="fwrow"><div class="fwid sm">${esc(r[0])}</div><div><p>${esc(r[1])}</p>${fwSteps(r[1]).length?`<div class="meta">${fwChips(r[1])}</div>`:''}</div></div>`).join('');
+  $('#fwb').innerHTML = h;
+  document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { fwFam = b.dataset.f; paintFw(); });
+  const qi = $('#fwq'); if (qi) qi.oninput = e => { fwQ = e.target.value; const p = qi.selectionStart; paintFw(); const q2 = $('#fwq'); q2.focus(); q2.setSelectionRange(p, p); };
+  document.querySelectorAll('.fws').forEach(b => b.onclick = () => { rf.step = b.dataset.s; rf.fail = -1; location.hash = '#/explore/reference/workflow'; });
+}
+
+/* ---------- explorer registry, index, writing, talks ---------- */
+const XG = {understand:['Understand','The concepts the series builds on'], trace:['Trace and test','Follow a path and test where capability changes'],
+  assess:['Assess and act','Judge the outcome, reduce it, and evidence the result'], align:['Align and monitor','Connect the work to indicators, controls, and frameworks']};
+const XR = [
+  {id:'anatomy', view:'anatomy', group:'understand', title:'Anatomy of an access relationship', q:'What does an access relationship consist of, and what risk question does each element raise?', src:[['found','s2']]},
+  {id:'lenses', view:'lenses', group:'understand', title:'Access paths, attack paths, and blast radius', q:'How do four lenses read the same identity differently, and which one asks about outcome?', src:[['found','s3']]},
+  {id:'patterns', view:'patterns', group:'understand', title:'AI agents and operating patterns', q:'When an agent is involved, who initiates, who performs, whose authority is exercised, and who is accountable?', src:[['found','s7']]},
+  {id:'ladder', view:'ladder', group:'understand', title:'From signals to measures', q:'What can a signal, an indicator, a measure, and a score each establish, and what can they not?', src:[['found','s10']]},
+  {id:'advisory', view:'advisory', group:'trace', title:'The advisory case', q:'How can every identity hold an appropriate grant while an unapproved outcome remains reachable? Follow it across two environments and through every step of the method.', src:[['p1','s3'],['p1','s4'],['p2','s4'],['p3','s1']]},
+  {id:'seamtest', view:'seamtest', group:'trace', isNew:true, title:'The seam test', q:'At a given seam, did capability stay the same, narrow, or change for the worse, and in which of the seven directions?', src:[['p2','s3'],['p3','s4']]},
+  {id:'rworkflow', view:'reference', tab:'workflow', group:'trace', title:'The reference workflow, step by step', q:'How does a request move through registration, role request, and each run, and where does a failure test stop it?', src:[['ref','workflow-as-built-today']]},
+  {id:'rseams', view:'reference', tab:'seams', group:'trace', title:'Each interface read as a seam', q:'What crosses each interface in the reference design, what does it guard against, and what risk remains?', src:[['ref','failure-modes-and-test-cases']]},
+  {id:'reduction', view:'reduction', group:'assess', isNew:true, title:'Administrative change and capability reduction', q:'When an object changes, what has actually been established about the capability, and what still has to be shown?', src:[['p2','s5']]},
+  {id:'cycle', view:'cycle', group:'assess', title:'The operating discipline', q:'What does each activity of the discipline do, and when is a change actually confirmed?', src:[['found','s4']]},
+  {id:'claims', view:'claims', group:'assess', title:'Kinds of evidence', q:'Which kind of claim does a piece of evidence support, and where would reading it further overreach?', src:[['found','s11'],['p3','s7']]},
+  {id:'record', view:'record', group:'assess', isNew:true, title:'The assessment record', q:'What does a complete assessment of one outcome hold? Read the advisory case’s record, or fill one in and export it.', src:[['p3','s2'],['p3','appendix']]},
+  {id:'indicators', view:'indicators', group:'align', title:'Indicator catalogue', q:'Which indicators can direct an assessment, at which step of the method, and toward which adverse direction?', src:[['found','appendix'],['p3','s9']]},
+  {id:'frameworks', view:'frameworks', group:'align', isNew:true, title:'Framework alignment', q:'Where does the companion’s design address each NIST SP 800-53 control, AI RMF function, and NIST agent-standards theme?', src:[['ref','appendix-c-framework-alignment']]},
+  {id:'rcontrols', view:'reference', tab:'controls', group:'align', isNew:true, title:'The control and policy map', q:'For each step of the reference workflow, who decides, where is it enforced, who owns the policy, and what evidence does it leave?', src:[['ref','control-and-policy-map']]},
+  {id:'rarch', view:'reference', tab:'architecture', group:'align', title:'The reference architecture', q:'Which components sit in which plane, and which interfaces connect them?', src:[['ref','appendix-a-reference-architecture']]}
+];
+const xHref = x => '#/explore/' + x.view + (x.tab ? '/' + x.tab : '');
+const srcLab = (d, s) => { const doc = byId[d], sec = doc.sections.find(y => y.id === s); const k = sec ? (shortK(sec) ? 'Section ' + Number(shortK(sec)) : (sec.kicker ? secLabel(sec).replace(/^APPENDIX (\w)$/, 'Appendix $1') : sec.title)) : ''; return `${doc.label}${k ? ', ' + k : ''}`; };
+function explorersView(){
+  return `<div class="wrap wide"><div class="kick">EXPLORE</div><h1 class="title">Explorers</h1>
+    <p class="doclead" style="margin-top:-14px">Each explorer turns a table, figure, or worked case from the series into something a reader can work. Each sits beside the section it comes from, and each section links to it. They illustrate the text; the PDFs at their DOIs remain the citable record.</p>
+    ${Object.entries(XG).map(([g, [n, d]]) => `<div class="xgroup"><h2>${esc(n)}</h2><p class="seen">${esc(d)}</p><div class="xgrid">${XR.filter(x => x.group === g).map(x => `<div class="xcard2"><a class="xt" href="${xHref(x)}">${esc(x.title)}${x.isNew?' <span class="newtag">NEW</span>':''}</a><p>${esc(x.q)}</p><div class="xsrc">${x.src.map(r => `<a href="#/${r[0]}/${r[1]}">${esc(srcLab(r[0], r[1]))}</a>`).join(' · ')}</div></div>`).join('')}</div></div>`).join('')}</div>`;
+}
+const POSTS = X.posts || [], TALKS = X.talks || [];
+const xLinks = ids => (ids || []).map(id => XR.find(x => x.id === id)).filter(Boolean).map(x => `<a class="tag dir" style="text-decoration:none" href="${xHref(x)}">${esc(x.title)}</a>`).join('');
+const termLinks = ts => (ts || []).filter(t => G[t]).map(t => `<a class="tag" style="text-decoration:none" href="#/${G[t].doc}/s${G[t].sec}">${esc(t)}</a>`).join('');
+function writingView(slug){
+  const p = slug && POSTS.find(x => x.slug === slug);
+  if (p) return `<div class="wrap"><div class="crumb"><a href="#/writing">Writing</a></div><div class="kick">${esc(p.date)}</div><h1 class="title">${esc(p.title)}</h1><div class="content">${p.html}</div>${p.terms||p.explorers?`<div class="xp-lab" style="margin-top:30px">RELATED IN THE SERIES</div><div class="meta">${termLinks(p.terms)}${xLinks(p.explorers)}</div>`:''}</div>`;
+  return `<div class="wrap"><div class="kick">MORE</div><h1 class="title">Writing</h1>
+    <p class="doclead" style="margin-top:-14px">Shorter pieces that take one idea from the series and apply it. Each post links to the terms it uses and the explorers it draws on.</p>
+    ${POSTS.length ? POSTS.map(x => `<a class="sr" href="#/writing/${esc(x.slug)}"><small>${esc(x.date)}</small><b>${esc(x.title)}</b><br/>${esc(x.summary)}</a>`).join('') : `<div class="empty"><b>No posts yet.</b> The first posts will appear here, newest first.</div>`}</div>`;
+}
+function talksView(){
+  return `<div class="wrap"><div class="kick">MORE</div><h1 class="title">Talks</h1>
+    <p class="doclead" style="margin-top:-14px">Presentations drawn from the series, with their slides and the explorers shown in each.</p>
+    ${TALKS.length ? TALKS.map(t => `<div class="talk"><small>${esc(t.date)} · ${esc(t.event)}${t.place?' · '+esc(t.place):''}</small><h3>${esc(t.title)}</h3><p>${esc(t.summary||'')}</p><div class="meta">${t.slides?`<a class="tag role" style="text-decoration:none" href="${esc(t.slides)}">Slides</a>`:''}${t.video?`<a class="tag role" style="text-decoration:none" href="${esc(t.video)}">Video</a>`:''}${xLinks(t.explorers)}</div></div>`).join('') : `<div class="empty"><b>No talks listed yet.</b> Each talk will appear here with its event, date, slides, and the explorers it used.</div>`}</div>`;
+}
 
 /* ---------- attribution footer (every page) ---------- */
 const LIC = 'https://creativecommons.org/licenses/by-nc-nd/4.0/', ORCID = 'https://orcid.org/0009-0008-7393-4548';
@@ -830,7 +1324,7 @@ const CITE = {intro:['Beyond Who Has Access: Why Identity Security Must Move Bey
   found:['Who-or-What Has Access: The Foundation of Identity Security Risk','Foundation'], p1:['Composed Capability: The Chain Behind the Action','Part I'],
   p2:['The Composed Perimeter: Recognizing When Composed Capability Becomes Identity Exposure','Part II'], p3:['Tracing Composed Capability: A Method for Discovering and Assessing Consequential Identity Paths','Part III'],
   ref:['Agent-Mediated Sensitive Reporting: Reference Architecture and Identity Workflow','applied companion']};
-const EXPLORE_DOCS = {advisory:['p1','p2','p3'], indicators:['found','p3'], reference:['ref'], paths:['intro']};
+const EXPLORE_DOCS = {advisory:['p1','p2','p3'], indicators:['found','p3'], reference:['ref'], paths:['intro'], seamtest:['p2','p3'], record:['p3'], reduction:['p2'], frameworks:['ref']};
 function pageDocs(r){
   if (r.doc) return [r.doc];
   if (FX[r.view]) return ['found'];
@@ -853,6 +1347,9 @@ function route(){
   if (parts[0] === 'explore') return {view: parts[1] || 'advisory', tab: parts[2]};
   if (parts[0] === 'glossary') return {view:'glossary'};
   if (parts[0] === 'about') return {view:'about'};
+  if (parts[0] === 'explorers') return {view:'explorers'};
+  if (parts[0] === 'writing') return {view:'writing', slug: parts[1]};
+  if (parts[0] === 'talks') return {view:'talks'};
   if (parts[0] === 'search') return {view:'search', q: parts.slice(1).join('/')};
   if (byId[parts[0]]) return {view: parts[1] ? 'section' : 'doc', doc: parts[0], sec: parts[1]};
   return {view:'home'};
@@ -876,10 +1373,17 @@ function render(){
   else if (r.view === 'search') h = searchView(r.q);
   else if (FX[r.view]) h = fxView(r.view);
   else if (r.view === 'reference') h = refView(r.tab);
+  else if (r.view === 'explorers') h = explorersView();
+  else if (r.view === 'writing') h = writingView(r.slug);
+  else if (r.view === 'talks') h = talksView();
+  else if (r.view === 'seamtest') h = seamView();
+  else if (r.view === 'record') h = recordView();
+  else if (r.view === 'reduction') h = redView();
+  else if (r.view === 'frameworks') h = fwView();
   main.innerHTML = h + attribution(r);
   window.scrollTo(0, 0);
   if (r.view === 'home' || r.view === 'paths') bindHome();
-  if (r.view === 'advisory'){ document.querySelectorAll('.envbar button').forEach(b => b.addEventListener('click', () => { envSel = b.dataset.env; paintAdvisory(); })); paintAdvisory(); }
+  if (r.view === 'advisory' && r.tab !== 'method'){ document.querySelectorAll('[data-env]').forEach(b => b.addEventListener('click', () => { envSel = b.dataset.env; paintAdvisory(); })); paintAdvisory(); }
   if (r.view === 'indicators'){
     paintIndicators();
     $('#fr').onchange = e => { fRole = e.target.value; paintIndicators(); };
@@ -889,6 +1393,11 @@ function render(){
   }
   if (FX[r.view]) fxBind(r.view);
   if (r.view === 'reference') refBind(r.tab);
+  if (r.view === 'seamtest') seamBind();
+  if (r.view === 'record') recordBind();
+  if (r.view === 'reduction') redBind();
+  if (r.view === 'frameworks') fwBind();
+  if (r.view === 'advisory') advBindTabs();
   const cp = $('#clearpath'); if (cp) cp.onclick = () => { setPath(null); render(); };
   $('#side').classList.remove('open');
   main.focus({preventScroll:true});
