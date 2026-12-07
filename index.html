@@ -419,6 +419,7 @@ function renderSide(route){
     return h; }
   const xa = v => route.view === v ? ' active' : '';
   const inX = XR.some(x => x.view === route.view);
+  h += `<div class="navgroup">DOWNLOADS</div>` + DOCS.filter(d => X.dois[d.id]).map(d => `<a class="navx" href="https://doi.org/${X.dois[d.id]}" target="_blank" rel="noopener">${esc(d.companion ? 'Applied companion' : d.label)} PDF <span class="navcount">↗</span></a>`).join('');
   h += `<div class="navgroup">EXPLORE</div>
     <a class="navx${route.view==='explorers'||inX?' active':''}" href="#/explorers">Explorers <span class="navcount">${XR.length}</span></a>
     <a class="navx${xa('glossary')}" href="#/glossary">Glossary</a>
